@@ -40,7 +40,7 @@ The core replay first checks all 207 recorded rows, then requires exit status ze
 
 Optional normalization, alternate-grid, and expected-failure checks are available with `python -B replay.py run controls`. Some controls deliberately leave a sufficient test unresolved and expect exit status 1.
 
-The accompanying Lean 4.24 supplement checks the rational joins, four finite Hall reductions, the finite-cut identity and the analytic scalar bounds. All 24 inspected theorems use only standard Lean axioms. The outward angular enclosures are certified by Arb. The continuous jointly measurable selection and the final outcome law are established in the written proof. [Lean statements, scope and reproduction](lean/README.md)
+The accompanying Lean 4.24 supplement checks the rational joins, four finite Hall reductions, signs of the proposal densities, the finite-cut identity and the analytic scalar bounds. All 34 inspected theorems use only standard Lean axioms. The outward angular enclosures are certified by Arb. The continuous jointly measurable selection and the final outcome law are established in the written proof. [Lean statements, scope and reproduction](lean/README.md)
 
 ## Credit and licenses
 

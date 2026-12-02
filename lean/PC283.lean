@@ -595,6 +595,94 @@ theorem finite_clipped_hall {ι : Type*} [Fintype ι] [DecidableEq ι]
   dsimp only at hRsplit_scaled
   nlinarith only [hRsplit_scaled, hbound, hp]
 
+/-- The cosine backup has density \(4t_+\). -/
+theorem cosine_backup_density_nonnegative (t : ℝ) : 0 ≤ 4 * max t 0 :=
+  mul_nonneg (by norm_num) (le_max_right _ _)
+
+/-- The ramp switch \(T=1-\sqrt{1-4/g}\) is nonnegative. -/
+theorem ramp_switch_nonnegative (g : ℝ) (hg : 4 ≤ g) :
+    0 ≤ 1 - Real.sqrt (1-4/g) := by
+  have hdiv : 0 ≤ 4/g := div_nonneg (by norm_num) (by linarith)
+  have hsqrt := Real.sqrt_le_sqrt (sub_le_self (1 : ℝ) hdiv)
+  rw [Real.sqrt_one] at hsqrt
+  exact sub_nonneg.mpr hsqrt
+
+/-- The ramp-and-plateau backup has density \(g\min(t_+,T)\). -/
+theorem ramp_backup_density_nonnegative (g t : ℝ) (hg : 4 ≤ g) :
+    let T := 1 - Real.sqrt (1-4/g)
+    0 ≤ g * min (max t 0) T := by
+  exact mul_nonneg (by linarith) (le_min (le_max_right _ _) (ramp_switch_nonnegative g hg))
+
+/-- The positive-part cosine first density stays nonnegative at the
+    normalization root, since the sign holds for every root coefficient. -/
+theorem positive_part_first_density_nonnegative (G a t : ℝ) :
+    0 ≤ max (G-a*(4*max t 0)) 0 :=
+  le_max_right _ _
+
+/-- The positive-part ramp first density has the same pointwise sign, using
+    the shifted envelope \(G+4c(t-T)_+\) and the actual ramp backup. -/
+theorem ramp_first_density_nonnegative (G a c g t : ℝ) :
+    let T := 1 - Real.sqrt (1-4/g)
+    0 ≤ max (G+4*c*max (t-T) 0 - a*(g*min (max t 0) T)) 0 :=
+  le_max_right _ _
+
+/-- The clipped first density is nonnegative when its cap mass \(M\)
+    is at least one, as certified by the outward mass calculation. -/
+theorem clipped_first_density_nonnegative (G ν α ε M : ℝ)
+    (hG : 0 ≤ G) (hε : 0 < ε) (hM : 1 ≤ M) :
+    0 ≤ G - ε*(min (α*ν) (G/ε)/M) := by
+  have hMpos : 0 < M := by linarith
+  apply sub_nonneg.mpr
+  calc
+    ε*(min (α*ν) (G/ε)/M) ≤ ε*((G/ε)/M) :=
+      mul_le_mul_of_nonneg_left (div_le_div_of_nonneg_right (min_le_right _ _) hMpos.le) hε.le
+    _ = G/M := by field_simp
+    _ ≤ G := (div_le_iff₀ hMpos).mpr (by nlinarith only [mul_nonneg hG (sub_nonneg.mpr hM)])
+
+/-- The radial envelope attains its lower bound \(2(1-c)\) at the poles. -/
+theorem radial_envelope_lower (c t : ℝ) (hc₀ : 0 ≤ c) (hc₁ : c ≤ 1) (ht : |t| ≤ 1) :
+    2*(1-c) ≤ 2*(Real.sqrt (1-c^2+c^2*t^2) - c*|t|) := by
+  have hprod : 0 ≤ c*(1-c)*(1-|t|) :=
+    mul_nonneg (mul_nonneg hc₀ (sub_nonneg.mpr hc₁)) (sub_nonneg.mpr ht)
+  have hsq : (1-c+c*|t|)^2 ≤ 1-c^2+c^2*t^2 := by
+    calc
+      _ ≤ 1-c^2+c^2*|t|^2 := by nlinarith only [hprod]
+      _ = _ := by rw [sq_abs]
+  linarith only [Real.le_sqrt_of_sq_le hsq]
+
+/-- §2 weighted first density \(E-\epsilon \nu\) is nonnegative
+    given the scalar pole bound. In the numerical interval, the pole-bound
+    input comes from the outward weighted certificate. -/
+theorem weighted_first_density_nonnegative (c ε t : ℝ)
+    (hc₀ : 0 ≤ c) (hc₁ : c ≤ 1) (ht : |t| ≤ 1) (hε : 0 ≤ ε)
+    (hpole : 0 ≤ 2*(1-c)-4*ε) :
+    0 ≤ 2*(Real.sqrt (1-c^2+c^2*t^2)-c*|t|) - ε*(4*max t 0) := by
+  have htmax : max t 0 ≤ 1 := max_le ((le_abs_self t).trans ht) zero_le_one
+  have hsub : ε*(4*max t 0) ≤ 4*ε := by
+    nlinarith only [mul_le_mul_of_nonneg_left htmax hε]
+  exact hpole.trans (sub_le_sub (radial_envelope_lower c t hc₀ hc₁ ht) hsub)
+
+/-- The same weighted first-law sign follows in the analytic range
+    from the proved scalar density bound. -/
+theorem analytic_weighted_first_density_nonnegative (c t : ℝ)
+    (hc : (cutoff : ℝ) ≤ c) (hc₁ : c < 1) (ht : |t| ≤ 1)
+    (hε : 0 ≤ realSurplus c) :
+    0 ≤ 2*(Real.sqrt (1-c^2+c^2*t^2)-c*|t|) - realSurplus c*(4*max t 0) := by
+  have hc₀ : 0 ≤ c := le_trans (by norm_num [cutoff]) hc
+  exact weighted_first_density_nonnegative c (realSurplus c) t hc₀ hc₁.le ht hε
+    (analytic_scalar_bounds c hc hc₁).2.le
+
+/-- When the rejection branch is used, its first density is the normalized
+    envelope \(E/(1+\epsilon)\). The sign follows from the actual surplus
+    formula throughout \(0<c<1\). -/
+theorem rejection_first_density_nonnegative (c t : ℝ)
+    (hc₀ : 0 < c) (hc₁ : c < 1) (ht : |t| ≤ 1) :
+    0 ≤ 2*(Real.sqrt (1-c^2+c^2*t^2)-c*|t|)/(1+realSurplus c) := by
+  have hpart : 0 ≤ (1-c^2)*realAtanh c/c :=
+    div_nonneg (mul_nonneg (by nlinarith) (hc₀.le.trans (atanh_ge_self c hc₀.le hc₁))) hc₀.le
+  have hnorm : 0 ≤ 1+realSurplus c := by unfold realSurplus; linarith
+  exact div_nonneg (by linarith only [radial_envelope_lower c t hc₀.le hc₁.le ht, hc₁]) hnorm
+
 /-- Finite product-law capacity of a cut. A pair can supply the cut exactly when
     at least one of its coordinates is in the cut. The omitted rectangle is
     the product of the complementary cut with itself. -/
@@ -649,6 +737,16 @@ theorem finite_cut_equivalence {α : Type*} [Fintype α] [DecidableEq α]
 #print axioms finite_ramp_hall
 #print axioms ramp_normalization
 #print axioms finite_clipped_hall
+#print axioms cosine_backup_density_nonnegative
+#print axioms ramp_switch_nonnegative
+#print axioms ramp_backup_density_nonnegative
+#print axioms positive_part_first_density_nonnegative
+#print axioms ramp_first_density_nonnegative
+#print axioms clipped_first_density_nonnegative
+#print axioms radial_envelope_lower
+#print axioms weighted_first_density_nonnegative
+#print axioms analytic_weighted_first_density_nonnegative
+#print axioms rejection_first_density_nonnegative
 #print axioms finite_incident_capacity
 #print axioms finite_cut_equivalence
 
