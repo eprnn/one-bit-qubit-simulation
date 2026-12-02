@@ -1,0 +1,4 @@
+scale=1000000000 angular_boxes=96x96x192 cut_bins=32
+c=[11/20,11/20] density_bound=[-0.0368797543140963165 +/- 6.28e-21] NEGATIVE_FIRST_LAW
+Covered c intervals: 
+The requested interval lacks a complete certificate.

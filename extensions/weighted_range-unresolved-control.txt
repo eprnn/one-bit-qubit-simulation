@@ -1,0 +1,5 @@
+scale=1000000000 angular_boxes=1x1x1 cut_bins=1
+c=[14/25,14/25] density_bound=[0.0173092905193294059 +/- 3.11e-20] tent_lower=0 margin=[-0.215672677370167649 +/- 4.68e-19] worst_w=[0,1] worst_polar_band=0 HALL_UNRESOLVED
+Covered c intervals: 
+Smallest margin lower endpoint [-0.21567267737016764853 +/- 2.77e-21] on [14/25,14/25]
+The requested interval lacks a complete certificate.

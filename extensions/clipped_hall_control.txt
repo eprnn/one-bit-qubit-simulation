@@ -1,0 +1,5 @@
+scale=1000000000 angular_boxes=1x1x1 cut_bins=1 mass_cells=256 alpha=21/20
+c=[13/25,13/25] cap_mass=[519362796851/512000000000,104644113003/102400000000] ratio_upper=537600000000/519362796851 tent_lower=0 margin=[-0.298784796953613538 +/- 3.51e-19] worst_w=[0,1] worst_polar_band=0 HALL_UNRESOLVED
+Covered c intervals: 
+Smallest margin lower endpoint [-0.29878479695361353765 +/- 4.70e-22] on [13/25,13/25]
+The requested interval lacks a complete certificate.

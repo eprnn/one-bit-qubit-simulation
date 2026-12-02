@@ -1,26 +1,48 @@
-# Exact one-bit simulation for partially entangled qubit pairs
+# Exact one-bit simulation of pure two-qubit states for $p\ge 0.70$
 
-For every pure two-qubit state with larger squared Schmidt coefficient **$p\ge 39/50=0.78$**, shared randomness and a single classical bit from Alice to Bob exactly reproduce the joint probabilities of **all local binary projective measurements**. The state is known to both parties and the shared randomness is independent of their inputs.
+For a known pure two-qubit state whose larger squared Schmidt coefficient is $p\ge 7/10$, Alice and Bob can reproduce the exact joint Born probabilities for every pair of local projective measurements using shared randomness and one classical bit from Alice to Bob. The parties know the state and work in its Schmidt bases. Their shared randomness is independent of the measurement settings. This is a partial result for Physics Commons problem PC-283. [Problem statement](https://openrsi.foundation/openrsi-physics/#commons/p/PC-283) · [Protocol and proof](original/PROOF.md)
 
-[Proof](PROOF.md) gives an analytic argument for $p\ge 163/200=0.815$ and a certified interval calculation from $p=39/50$ through $p=413/500=0.826$. The two ranges overlap and establish the stated interval. The new range extends the sufficient threshold of Renner and Quintino's published one-bit protocol, $p_0\approx 0.8342617567$. The construction gives a partial result for [Physics Commons PC-283](https://openrsi.foundation/openrsi-physics/#commons/p/PC-283). The interval $1/2<p<39/50$ remains outside this result. The maximally entangled endpoint $p=1/2$ already has an exact one-bit protocol. The task’s registered checker validates negative Bell-separation certificates. This positive protocol comes with an independent arithmetic verifier and a proof for expert review. [Renner and Quintino, §5 and Appendix D](https://arxiv.org/html/2207.12457v2)
+## Proof and coverage
 
-Alice and Bob use shared randomness to draw two independent proposal directions from fixed distributions. Alice may use both directions and her own setting to select an index, which she sends in one bit. A Hall-type inequality guarantees that selection with the exact target law is possible jointly measurably for all Alice settings. The proof uses the Renner–Quintino outcome responses. It imposes no finite precision or computational efficiency bound on the parties' selection procedure and makes no priority claim for the representation, selection criterion, or use of two directions.
+The protocol draws two independent shared directions from distributions that depend on the state. Alice sees both, selects a direction using her measurement setting and sends its index. The selected direction has the required law when the Hall inequalities hold for every measurable cut. The measurable selection argument and the outcome rule in §§1–3 of the original proof apply to each pair of proposal laws below. The same proof handles deterministic projective measurements and the product endpoint. [Original proof](original/PROOF.md) · [Continuum Hall and angular bounds](extensions/visible_range-README.md)
 
-## Reproduce the interval certificate
+Write $c=2p-1$. The numerical certificate covers the following closed intervals.
 
-Use Python 3.12 or later and install the pinned packages in an isolated environment.
+- $p\in[0.70,0.73]$, ramp-and-plateau backup of gain $38/5$. The lower schedule covers $[0.70,0.71]$ in 13 boxes. Three adjoining bands cover $[0.71,0.73]$ in 21 boxes. [Ramp proof](extensions/ramp_README.md) · [Lower schedule](extensions/ramp_gap_README.md)
+- $p\in[0.73,0.76]$, positive-part first proposal with a cosine backup, 30 boxes. [Positive-part proof](extensions/positivepart_README.md)
+- $p\in[0.76,0.78]$, clipped north subtraction, 20 boxes. [Clipped proof](extensions/clipped_README.md)
+- $p\in[0.78,0.826]$, weighted Hall bound, 23 boxes. [Original proof, §5](original/PROOF.md)
+
+Each box uses outward bounds over its full parameter interval, every Alice setting and all cut masses. The exact rational endpoints give 107 contiguous boxes covering $c\in[2/5,163/250]$. The analytic argument in §4 covers $p\in[0.815,1]$ and overlaps the interval certificate on $[0.815,0.826]$. [Analytic continuation and arithmetic bounds](original/PROOF.md)
+
+The protocol proves existence and allows continuous shared randomness. Finite-precision implementation and efficiency are outside its scope, as are mixed states and general POVMs. The interval $1/2<p<0.70$ remains open here. At $p=1/2$ an existing one-bit protocol applies. [Scope and prior work](original/README.md) · [Prior one-bit protocols](original/PROOF.md#prior-work)
+
+## Reproduce the certificate
+
+From this directory, Python's standard library suffices to check the SHA-256 manifest and read all seven saved stdout files. The verifier checks the number, positive status and exact endpoints of every row. The plan prints each core command, working directory, expected exit code and stdout file.
 
 ```sh
-python -m venv .venv
-. .venv/bin/activate
-python -m pip install -r requirements.txt
-python -B weighted_range.py --require-all
+python3 -B replay.py verify
+python3 -B replay.py plan core
 ```
 
-This checks 23 closed rational bands covering $c=2p-1\in[14/25,163/250]$. The command fails if any band lacks a positive certificate or coverage is incomplete. The minimum Hall margin exceeds 0.1133. See the [complete output](weighted_range-full.txt), [derivation and rounding bounds](PROOF.md), and [work log](log.md).
+For a fresh CPU replay, use CPython 3.14.10, the reference version recorded for the original weighted run. The requirements file pins python-flint 0.9.0 and NumPy 2.5.5. [Original verification log](original/log.md) · [Pinned dependencies](original/requirements.txt)
+
+```sh
+python3.14 -m venv .venv
+. .venv/bin/activate
+python -m pip install -r original/requirements.txt
+python -B replay.py run core
+```
+
+The core replay first checks all 107 recorded rows, then requires exit status zero and byte-identical stdout for each of the seven certificate commands. A fresh CPU replay on 2026-12-02 matched all seven, taking 108.2 seconds including environment setup. The analytic continuation is derived in the proof, with a separate exact rational calculation at its lower endpoint. [Analytic continuation](original/PROOF.md) · [Verification log](log.md) · [Arithmetic replay output](check_output.txt)
+
+Optional normalization, alternate-grid, and expected-failure checks are available with `python -B replay.py run controls`. Some controls deliberately leave a sufficient test unresolved and expect exit status 1.
 
 ## Credit and licenses
 
-Erno Pirinen directed this AI-assisted research. A Google Gemini research agent proposed testing two distinct candidate distributions. OpenAI Codex agents using GPT-6.2 developed and checked the proof, literature comparison and interval verifier. [Erno Pirinen’s research](https://ernopirinen.com/#research) · [GitHub](https://github.com/eprnn) [Prior work and attribution](PROOF.md#prior-work)
+Erno Pirinen directed the AI-assisted research. A Google Gemini research agent proposed trying distinct proposal distributions. Neon (Google Gemini) proposed the positive-part first law and its corrected Hall bound, and proposed the ramp-and-plateau backup and candidate gains. Opus corroborated the earlier raw-law boundary. OpenAI Codex agents using GPT-6.2 developed and checked the proof, literature comparison and interval verifier. [Original attribution](original/README.md) · [Positive-part attribution](extensions/positivepart_README.md) · [Ramp attribution](extensions/ramp_README.md)
 
-Original code is available under the [Apache License 2.0](LICENSE-CODE.txt). The written proof, documentation and results are available under [CC BY 4.0](LICENSE-TEXT.txt).
+The directional representation, envelope and outcome rules build on Renner and Quintino's work. The original proof also discusses Degorre, Laplante and Roland's two-candidate choice method and Tang, Wang and Bai's use of the Strassen–Artstein random-selection criterion. [Prior work and references](original/PROOF.md#prior-work)
+
+The code in this release is licensed under Apache License 2.0. The proof, documentation and results are licensed under CC BY 4.0. Both license texts and the original files are preserved under `original/`. [Code license](original/LICENSE-CODE.txt) · [Text license](original/LICENSE-TEXT.txt)
