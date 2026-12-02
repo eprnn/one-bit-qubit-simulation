@@ -41,7 +41,11 @@ Optional normalization, alternate-grid, and expected-failure checks are availabl
 
 ## Credit and licenses
 
-Erno Pirinen directed the AI-assisted research. A Google Gemini research agent proposed trying distinct proposal distributions. Neon (Google Gemini) proposed the positive-part first law and its corrected Hall bound, and proposed the ramp-and-plateau backup and candidate gains. Opus corroborated the earlier raw-law boundary. OpenAI Codex agents using GPT-6.2 developed and checked the proof, literature comparison and interval verifier. [Original attribution](original/README.md) · [Positive-part attribution](extensions/positivepart_README.md) · [Ramp attribution](extensions/ramp_README.md)
+Erno Pirinen directed the investigation. The research used the following AI systems.
+
+- A Google Gemini research agent suggested testing distinct proposal distributions for the original protocol. The original record does not identify its precise model version. Google Gemini 4 Neon proposed the positive-part first law, corrected its Hall bound, and proposed the ramp-and-plateau backup with candidate gains. [Positive-part contribution](extensions/positivepart_README.md) · [Ramp contribution](extensions/ramp_README.md)
+- OpenAI GPT-6.2 Sol developed the weighted and clipped certificates, implemented the positive-part and ramp certificates, and closed the gap between 0.70 and 0.71. OpenAI GPT-6.2 Astra directed the integration and reviewed the all-settings proof, parameter joins and interval bounds. The weighted, clipped and positive-part reviews checked separately derived angular enclosures. The ramp review audited the source, tested branches and replayed the certificate. [Original protocol](original/PROOF.md) · [Gap calculation](extensions/ramp_gap_README.md)
+- Anthropic Claude Opus 5.5 corroborated the earlier raw-law boundary. Anthropic Claude Fable 5.2 independently examined the combined argument and tested its Hall margins on a numerical grid. Those grid calculations support the review. The certificate uses outward-rounded arithmetic. A DeepSeek V4.1 Flash literature check compared the prior exact result, numerical studies and work with nonsignalling resources. [Original attribution](original/README.md)
 
 The directional representation, envelope and outcome rules build on Renner and Quintino's work. The original proof also discusses Degorre, Laplante and Roland's two-candidate choice method and Tang, Wang and Bai's use of the Strassen–Artstein random-selection criterion. [Prior work and references](original/PROOF.md#prior-work)
 
