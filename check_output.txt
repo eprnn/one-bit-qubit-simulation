@@ -1,7 +1,7 @@
 Positive-construction arithmetic replay / 2026-12-02 UTC
 Python, NumPy and python-flint on a Colab host CPU
 Elapsed time including environment setup: 108.2 s
-The following seven stdout SHA-256 values were independently compared with the embedded transcripts. The venue has issued no verdict for this proof.
+The following seven stdout SHA-256 values were independently compared with the embedded transcripts. These values describe the positive-construction verifier.
 
 extensions/ramp_gap_main.txt    exit 0    MATCH    0b2986d35ce818720ef8400b6c750e1f3cc9d86361fc2c7bc80f379a62ebbd74
 extensions/ramp_join.txt    exit 0    MATCH    1961489dc276542f6ae9b2c4d32099a7ddd81fc1059a2a2b6f6196ac840165ae
@@ -10,3 +10,12 @@ extensions/ramp_upper.txt    exit 0    MATCH    1a2fe2f97dd5a0c47142f12888c2a132
 extensions/positivepart_full.txt    exit 0    MATCH    b2aec2169b19fecf43b698fcaafee8b7aaadb9a08e401f8715090db0cbb3f4a5
 extensions/clipped_main.txt    exit 0    MATCH    ff0e1d8e08901119ccfd38408ad3be10567c38c8d6874904357be2079ba755a0
 original/weighted_range-full.txt    exit 0    MATCH    5efda6ec0b3298e9a3e26cfeb9064efe09de9aa73329117c13fadd70141f6205
+
+Six additional gain-band certificates / 2026-12-02 UTC
+Fresh Colab host CPU replay, 88.6 s including environment setup.
+extensions/ramp_gain_5_p6900-p7000.txt    exit 0    MATCH    2a739b61efeb45264a5e9c272b53902bec028f8498ba19f06aabedf70082d620
+extensions/ramp_gain_11-2_p6800-p6900.txt    exit 0    MATCH    f8ce974b5222ef06bcca441d609d179967f97507d84d72f0aabb3fbbcdb27dda
+extensions/ramp_gain_23-4_p6700-p6800.txt    exit 0    MATCH    c17d80e8e5f0858e23d63ce8ea3aa72a99c80ef461c700b8c77cc9631ea90d8b
+extensions/ramp_gain_25-4_p6650-p6700.txt    exit 0    MATCH    fecd333fc0b08e58477ddbcb8052a7bb1e26778345c2920b8114cea76a5dd042
+extensions/ramp_gain_25-4_p6625-p6650.txt    exit 0    MATCH    288665c9a7545fb7dd2ccaac128e666e9ee4e938ec689102a3da0e535b50a338
+extensions/ramp_gain_25-4_p6600-p6625.txt    exit 0    MATCH    e691a3be2eca36260a4cfc220b563f08a5a48628ca8b164bfe4b79b7cb6de848

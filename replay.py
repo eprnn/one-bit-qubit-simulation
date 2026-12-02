@@ -13,6 +13,20 @@ import sys
 
 ROOT = Path(__file__).resolve().parent
 ROW = re.compile(r"^c=\[([^,]+),([^]]+)\].* POS$")
+GAIN_ROW = re.compile(
+    r"c=\[([^,]+),([^]]+)\] a=\[([^,]+),([^]]+)\] "
+    r"mass_at_bracket=\[([^,]+),([^]]+)\] tent_lower=([^ ]+) margin=([^ ]+) .* POS"
+)
+
+# Each tuple records the saved stdout, exact c endpoints, box width and gain.
+GAIN_BANDS = (
+    ("ramp_gain_25-4_p6600-p6625.txt", ".32", ".325", ".00025", "6.25"),
+    ("ramp_gain_25-4_p6625-p6650.txt", ".325", ".33", ".00025", "6.25"),
+    ("ramp_gain_25-4_p6650-p6700.txt", ".33", ".34", ".0005", "6.25"),
+    ("ramp_gain_23-4_p6700-p6800.txt", ".34", ".36", ".001", "5.75"),
+    ("ramp_gain_11-2_p6800-p6900.txt", ".36", ".38", ".002", "5.5"),
+    ("ramp_gain_5_p6900-p7000.txt", ".38", ".40", ".002", "5"),
+)
 
 
 @dataclass(frozen=True)
@@ -24,6 +38,12 @@ class Case:
 
 
 SUITES = {
+    "gain": [
+        Case("extensions/ramp_range.py", name,
+             f"--lower {lo} --upper {hi} --width {width} --gain {g} --scale 1000000000 "
+             "--polar 192 --latitudes 192 --azimuths 384 --cut-bins 48 --panels 2048 --require-all")
+        for name, lo, hi, width, g in GAIN_BANDS
+    ],
     "weighted": [Case("original/weighted_range.py", "weighted_range-full.txt")],
     "clipped": [Case("extensions/clipped_range.py", "clipped_main.txt")],
     "positivepart": [Case("extensions/positivepart_range.py", "positivepart_full.txt")],
@@ -58,11 +78,16 @@ SUITES = {
         Case("extensions/ramp_gap_audit.py", "ramp_gap_audit.txt", ""),
     ],
 }
-SUITES["core"] = [case for group in ("ramp", "positivepart", "clipped", "weighted") for case in SUITES[group]]
+SUITES["core"] = [
+    case for group in ("gain", "ramp", "positivepart", "clipped", "weighted") for case in SUITES[group]
+]
 SUITES["all"] = SUITES["core"] + SUITES["controls"]
 
-# Exact c endpoints and row counts for the seven indispensable transcripts.
-TRANSCRIPTS = (
+# Exact c endpoints and row counts for the thirteen indispensable transcripts.
+TRANSCRIPTS = tuple(
+    (f"extensions/{name}", lo, hi, (Fraction(hi) - Fraction(lo)) / Fraction(width))
+    for name, lo, hi, width, _ in GAIN_BANDS
+) + (
     ("extensions/ramp_gap_main.txt", "2/5", "21/50", 13),
     ("extensions/ramp_join.txt", "21/50", "43/100", 10),
     ("extensions/ramp_bridge.txt", "43/100", "89/200", 8),
@@ -77,11 +102,28 @@ def digest(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+def verify_gain_rows(name, lines, width, gain):
+    header = f"scale=1000000000 angular_boxes=192x192x384 cut_bins=48 panels=2048 gain={Fraction(gain)}"
+    if not lines or lines[0] != header:
+        raise ValueError(f"Unexpected arithmetic settings in {name}")
+    for line in lines:
+        if not line.startswith("c="):
+            continue
+        match = GAIN_ROW.fullmatch(line)
+        if match is None:
+            raise ValueError(f"Malformed gain certificate in {name}")
+        lo, hi, a_lo, a_hi, mass_lo, mass_hi, tent, margin = map(Fraction, match.groups())
+        if hi - lo != Fraction(width) or not (0 < a_lo < a_hi and mass_hi < 1 < mass_lo):
+            raise ValueError(f"Incorrect box width or normalization signs in {name}")
+        if margin != tent - a_hi or margin <= 0:
+            raise ValueError(f"Invalid Hall margin in {name}")
+
+
 def verify():
     hashes = {}
     managed = {"README.md", "replay.py", "log.md", "check_output.txt"}
-    for folder in ("original", "extensions"):
-        managed.update(path.relative_to(ROOT).as_posix() for path in (ROOT / folder).rglob("*") if path.is_file())
+    for folder in ("original", "extensions", "lean"):
+        managed.update(path.relative_to(ROOT).as_posix() for path in (ROOT / folder).rglob("*") if path.is_file() and ".lake" not in path.relative_to(ROOT).parts)
     for line in (ROOT / "SHA256SUMS").read_text().splitlines():
         expected, name = line.split("  ", 1)
         if name not in managed or name in hashes or not re.fullmatch(r"[a-f\d]{64}", expected):
@@ -97,10 +139,13 @@ def verify():
             raise ValueError(f"Unmanifested replay input for {case.path} and {receipt}")
 
     core_receipts = tuple(Path(case.path).with_name(case.receipt).as_posix() for case in SUITES["core"])
-    if core_receipts != tuple(name for name, *_ in TRANSCRIPTS):
-        raise ValueError("Core replay and coverage checks must use the same seven receipts")
+    if len(core_receipts) != 13 or core_receipts != tuple(name for name, *_ in TRANSCRIPTS):
+        raise ValueError("Core replay and coverage checks must use the same thirteen receipts")
 
-    current = Fraction(2, 5)
+    for name, _, _, width, gain in GAIN_BANDS:
+        verify_gain_rows(name, (ROOT / "extensions" / name).read_text().splitlines(), width, gain)
+
+    lower = current = Fraction(8, 25)
     total = 0
     for name, lo, hi, count in TRANSCRIPTS:
         if current != Fraction(lo):
@@ -119,8 +164,12 @@ def verify():
         if current != Fraction(hi):
             raise ValueError(f"Incorrect final endpoint in {name}")
         total += count
+    analytic_start = Fraction(63, 100)
+    if total != 207 or current != Fraction(163, 250) or not lower <= analytic_start <= current <= 1:
+        raise ValueError("Incomplete coverage or missing overlap with the analytic proof")
     print(f"Verified {len(hashes)} file hashes and {total} recorded positive rows across "
-          f"{len(TRANSCRIPTS)} receipts covering c=[2/5,{current}].", flush=True)
+          f"{len(TRANSCRIPTS)} receipts covering c=[{lower},{current}].", flush=True)
+    print(f"The analytic range c=[{analytic_start},1] overlaps on [{analytic_start},{current}].", flush=True)
 
 
 def replay(cases, execute):

@@ -11,8 +11,12 @@ $p\in[0.70,0.71]$. [Gap certificate](ramp_gap_README.md) ·
 [Lower band](ramp_join.txt) · [Middle band](ramp_bridge.txt) ·
 [Upper band](ramp_upper.txt) · [Earlier cosine calculation](positivepart_README.md).
 
-Neon (Google Gemini) proposed the ramp-and-plateau backup and supplied
-numerical candidate gains. This verification recomputes the probability
+Google Gemini 4 Neon proposed the ramp-and-plateau backup and supplied
+numerical candidate gains. Anthropic Claude Fable 5.2 selected and checked
+six adjoining bands extending the calculation to $p=0.66$.
+[Adjoining gains](ramp_gain_README.md)
+
+This verification recomputes the probability
 laws and the Hall bounds with outward arithmetic.
 
 ## Probability laws

@@ -7,8 +7,9 @@ The result uses two independent proposals that Alice sees before selecting
 one. [Primary replay](positivepart_full.txt) ·
 [Continuous-selection proof](visible_range-README.md).
 
-Neon (Google Gemini) proposed the positive-part first law and its corrected
-Hall bound. Opus separately corroborated the earlier raw-law boundary.
+Google Gemini 4 Neon proposed the positive-part first law and its corrected
+Hall bound. Anthropic Claude Opus 5.5 checked the weighted Hall margin at
+$p=0.83$ and the raw-proposal positivity boundary near $p=0.778$.
 This verifier derives the normalization bracket and recomputes the
 positive-part bound with outward arithmetic.
 
