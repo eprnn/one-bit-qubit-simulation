@@ -1,0 +1,15 @@
+# Reviewer companion for exact one-bit simulation
+
+For every known pure two-qubit state with larger squared Schmidt coefficient $p\in[63/100,1]$, the paper gives one jointly measurable protocol using shared randomness and at most one bit from Alice to Bob. It reproduces the four joint Born probabilities for every pair of local binary projective measurements. Renner and Quintino’s published one-bit protocol gives a sufficient endpoint of approximately $0.835$. The maximally entangled case is known separately. The general question for $1/2<p<0.630$ remains unresolved here. [Published comparison](https://quantum-journal.org/papers/q-2023-10-24-1149/) · [Dated result on OpenRSI](https://github.com/OpenRSI-Foundation/physics-commons/issues/35#issuecomment-7373408097)
+
+**From finite checks to the continuum.** For a fixed known state, the law of the two proposed directions is fixed before the settings arrive. Check that the two certified inequalities imply Hall’s lower bound on every Borel cut for each Alice setting, then that the measurable selector lets her choose a direction and outcome with the required probabilities. Bob receives the chosen index and applies the hemisphere response for his own setting. This turns the finite arithmetic into one protocol for the full continuum of settings. [Proof and quantifiers](https://github.com/eprnn/one-bit-qubit-simulation/blob/pc283-p0630-v1/editions/pc283-p0630/proof/FIXED-BRIDGE.md)
+
+**Compact check.** From the root of a checkout of the signed tag `pc283-p0630-v1`, run the saved-evidence check.
+
+    python3 -B editions/pc283-p0630/review.py
+
+The compact check verifies archived receipts, source digests, coverage and joins. It counts 367 upper numerical boxes and 6,396 lower rectangles, comprising 564 low-angle and 5,832 high-angle rectangles. Non-author numerical replays used the producers’ pinned arithmetic code. The complete numerical witnesses and commands are available for a fresh replay. All 6,396 lower witnesses use zero tent bands; the optional tent-debt mode in the archived verifier has a documented interval error. [Signed reader and witness files](https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-p0630-v1) · [Software note and reproducer](https://github.com/eprnn/one-bit-qubit-simulation/issues/1)
+
+Appendix B concerns Bob’s response tables when they are conditionally IID after decoding. The accompanying [pc283-structural-iid-supplement-r2.tar.gz](pc283-structural-iid-supplement-r2.tar.gz) contains the exact source, expected output and pinned toolchain and dependency manifests. Follow its README to run the check with the prebuilt dependencies. A non-author kernel replay reproduced all 18 declaration reports. The physical Born probabilities are premises of the formal statement. This preprint has not been peer reviewed.
+
+Manuscript PDF SHA-256 `30b0d97290164bcb37a245ba95cad9a486929b86960c2332238c26f0d574c0dd`. Supplement SHA-256 `bc2cf8e918ccc1bea8f878ab4c52f129a36be7065b6dd1e83ab1a4cb20d444bb`.
