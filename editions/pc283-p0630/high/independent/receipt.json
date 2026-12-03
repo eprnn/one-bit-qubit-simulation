@@ -1,0 +1,110 @@
+{
+  "accepted_numerical_rows": 5832,
+  "control_alterations": 224,
+  "control_originals": 32,
+  "corpus_digest_list_sha256": "f80576a17cb1586929518ebf0e1a0f76ad3407620f4242611cd241a93ea975e8",
+  "independent_reviewer": "Anthropic Claude Fable 5.2",
+  "law_sha256": "e6a5873a975f8e1698e88a07557bb22d2a741abad531e35eaed8ad4794d58774",
+  "ordered_structural_face_hashes": 11664,
+  "producer_receipt_sha256": "d091bff657b2dc5e7f9f68aaa42f1ae084ef8c35e324546d07a1d7b06803f338",
+  "public_file_sha256": {
+    "base-edges.json": "1307a0a8da53c14b298d4a79cc3e662192ad208ab9ce1220aec556b62dabdaec",
+    "controls.jsonl": "5a6fb50a03d072e06eaae6156f0f3f18b2480f482099a04f371e435c6497ff58",
+    "leaves.jsonl": "06e25012f82e3b7afb651541f6d7ba37345ce98795e396b2c5a3a13b9ed525b5",
+    "results.jsonl": "d425249f1c2c8bbbc70cb71cf9a44436110a0b62b73dfb593f2a61561c675153"
+  },
+  "runner_sha256": "a36e3b5114b705d04cc08113ca1364d676702090376ec61bc482a2d2fcaa78fd",
+  "runs": [
+    {
+      "raw_scientific_file_sha256": {
+        "controls.jsonl": "10e0c9370f3a96eb4e12b0a8b623080e0e9b13f498095017616155ce7060f7e3",
+        "leaves.json": "d1eaef4fd94ada4712d97d23670432ed644480b00c6d7d375a939f39bfe9d1ad",
+        "results.jsonl": "c19addbb2d38aa2472c845d6f05dcf11d7523333faf6223d12940785940cf348"
+      },
+      "shards": [
+        0,
+        1
+      ],
+      "source_summary_sha256": "03afb5bfe8cced16ec1a8c5c8751506ac2eb490d0c668f5fa0827384c65daec6"
+    },
+    {
+      "raw_scientific_file_sha256": {
+        "controls.jsonl": "79aa8ac4e8061e6817a6e33775a308df4888d9e9b148d7492aa7991e5720070d",
+        "leaves.json": "16403582800444ae9744bdd49d7cadb98eaadee70a653338c19dfbd2e448af0a",
+        "results.jsonl": "0d75eb92faa77ffba898e85357a7157f2cbb538c9eb432880b43dd41d7fe1f9e"
+      },
+      "shards": [
+        2,
+        3
+      ],
+      "source_summary_sha256": "ad80210d3dc82fb8f990c954ae07131084357980a4c928acc0bb037c25bb37f6"
+    },
+    {
+      "raw_scientific_file_sha256": {
+        "controls.jsonl": "1e5f19ccdac1c10b867a89ccb3bd12e42307369df4da60797594bcf1923e2bdf",
+        "leaves.json": "feecc17098471ee308b6138b252fe1844810001a3864eb17427feae30d1168b0",
+        "results.jsonl": "4130111489fbd0339c4f8f5c1cafb66103cf32b630a76a78bbeea9e884dff05c"
+      },
+      "shards": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "source_summary_sha256": "82ab18ec55d04ee079f1e0e22c0a36666ff9000ae1309a55b434ca3be3db72c1"
+    },
+    {
+      "raw_scientific_file_sha256": {
+        "controls.jsonl": "08cc699084e8b8386d1eb8cc1f4b092260101be3e54d393884ce5c745c82401c",
+        "leaves.json": "e3ae11e8f98b882ac00843e60022d50710afb5d6c1e0de9b8ed1deeb2fa3fe48",
+        "results.jsonl": "883f64fdfcdf5a94b4f1f1e05efb5fe988ec041ca899c3887fae6bfa10eb5ad4"
+      },
+      "shards": [
+        10
+      ],
+      "source_summary_sha256": "de7a1df0a4b61c9d75a56b61635fc250c20297cb862edd657e79485ecc52572c"
+    },
+    {
+      "raw_scientific_file_sha256": {
+        "controls.jsonl": "73deb603037cecd7bfce0b0e434f3dc87a8f87b7433a4101ce7b778dbbc12b54",
+        "leaves.json": "c825c20b4c27895c5feff27d1afaace4a7a37be4e70fde3684860f432f70fe99",
+        "results.jsonl": "f98c955eefea270903c7fc09421e82b9e410068f8aa759c451f3f6887ca7d5d7"
+      },
+      "shards": [
+        11
+      ],
+      "source_summary_sha256": "318c1c9a90c77bc67c74d727bf55ae27ee22f20e0a4320835be569f3987f095c"
+    },
+    {
+      "raw_scientific_file_sha256": {
+        "controls.jsonl": "3921a1e67705997b050d2413bb4d275c396ce7e7cda6147278d3e24dc2ffb806",
+        "leaves.json": "ffe598b45ea7594a042256214c8ebee0d4056b74e0e4d5d1dc6eb69cf8ac6df1",
+        "results.jsonl": "babfa9917b96d662b6e45e266a528938bcd500704d3af84d07a7563419b33754"
+      },
+      "shards": [
+        12,
+        13
+      ],
+      "source_summary_sha256": "2b6ff74150996e62a64b435dbd6cedfe5cd55bb17251c76f41703d2e842e095d"
+    },
+    {
+      "raw_scientific_file_sha256": {
+        "controls.jsonl": "9aa7eb3f3bfef6533bee26e567c7dcffc17a7f8989eda0a3f007fcbedfdbdd24",
+        "leaves.json": "1d520aa080d57a189eb4a28eef25b64f1db6341bb4201ef04cbf897e16471aaf",
+        "results.jsonl": "360bb21cbe32e276e4fe9e79a82d5d753017eea9fc3fc72645e308fba214561b"
+      },
+      "shards": [
+        14,
+        15
+      ],
+      "source_summary_sha256": "63aed229ebadfdac61f48c07ed76358cd5aff73cc724ad8d69abe33d96de4d44"
+    }
+  ],
+  "schema": "fixed-q630-high-scientific-receipt/1",
+  "source_folder_hashlist_sha256": "ee44e7e350018d6b7dea221ee5dd4e97d5f10ac5c089bb50d013b772f92ad9c2",
+  "source_independent_report_sha256": "0dd165dab401beaa028e13f85af06abb89134aa97d331dd943492f63de2c4b0a",
+  "source_manifest_sha256": "12392749d8e0c044ec98469f6dab9b0457cfee16d46122904491919c68d77671",
+  "witness_producer": "Google Gemini 4 Neon"
+}

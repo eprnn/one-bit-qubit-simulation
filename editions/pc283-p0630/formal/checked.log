@@ -1,0 +1,12 @@
+Independent low readback: 564 leaf identities, bounds, hashes and accepted replay lines.
+Original high readback: 16 pinned rosters, 5832 identities, bounds and four hashes each.
+High byte samples: first regular member in each of 16 TARs, both decoded face hashes.
+Rejected omitted high seam leaf: broken angular join on state ticks 520..522 at 5000000000000
+Rejected one-tick inward high seam: broken angular join on state ticks 520..522 at 5000000000000
+6396 source rectangles, 24 common state slabs, 339 runs; Roster.lean cbb6dfb6d7cd599e65b54db2b5a4022a4f32e60dc8d8f9ba0f8520fa427e22f6
+Lean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+'FixedQ630.actual_mesh' does not depend on any axioms
+'FixedQ630.actual_angle_seam' does not depend on any axioms
+'FixedQ630.q630_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedQ630.bandI_seam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FixedQ630.join_upper' depends on axioms: [propext, Classical.choice, Quot.sound]

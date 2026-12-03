@@ -1,0 +1,1581 @@
+{
+  "coverage": {
+    "c": [
+      "7/25",
+      "29/100"
+    ],
+    "p": [
+      "16/25",
+      "129/200"
+    ]
+  },
+  "evidence_sha256": {
+    "S000.txt": "ee03cbd86796d9c81a1683b9f8ff029cd3ff227806494779b20d36b2ff603287",
+    "S001.txt": "1ee6736d1085cd1396a5ab11699aec8a8404ed053fc89d18c9148a4c1f2a70a6",
+    "S002.txt": "fde8e509a6114d4654cfc98ba7efb2761b08773a2c8b8f582d1ad533d1d97c93",
+    "S003.txt": "f72194e521fb053f1f401f48ac8ae48ccd1258558df19e16ac11ac4cf7cbb9c4",
+    "S004.txt": "dc80d413003ec6ad0e3ed9121d166690f74ecca280701f40b9c1d96a460d726e",
+    "S005.txt": "c02197fcae5cc018ef25b1245987f89ff0a968806f11cbc28e427904d191f382",
+    "S006.txt": "6cb997fb1e2a2cc8a08f958bc0528d72cf8b162f880adc36d5a6ce73adaff325",
+    "S007.txt": "b762105e7043143106850f60686423dc62c0f898815928f1b8ccd08f13a32314",
+    "S008.txt": "29a5cb96c510bed06169ae6d56406d8e387834e8226fef34cca7130b78d73f2c",
+    "S009.txt": "8bf41ef3c2c804ef32cbb9c1e6a395ffa27c65bfffe395de56b87bf5ae346a24",
+    "S010.txt": "d007f7c2c6719aaa9037f523afa5ba159f9454d99229dd0278625db004cd75be",
+    "S011.txt": "97caf0c8c7c82a391eb833bd9a0c777e35aa57e00e60007eb31dee5c6c5374ba",
+    "S012.txt": "5e4ef95240c0ff380dbfa6fcf3a55c5d771ab4002c1af6fe992a3f571762154c",
+    "S013.txt": "393e64a1806351020b30e9e9d819939bd3da85245d55ef2bc3aaa78805e62678",
+    "S014.txt": "9148b82f21cff0107d2f2284aee3e0988b6a5f26b79b35e9c095c8ae225598e2",
+    "S015.txt": "5c42a81cd9912e042529b53839f2b6fbcecedd39e7fd179bd5fa755de2a83beb",
+    "S016.txt": "b036f8df8dd9c13b406cf7953f58e380cdba8540a66ef58ab38b7f9aaa0b7cde",
+    "S017.txt": "06e2bb1c7b0b3a2d2a18e621a622bfe9c1f044749f8522ccc749a6a38d7563be",
+    "S018.txt": "564e8fbce3dc358ce056ca6704cd360a26993632aa8bfa8da15334c64389960d",
+    "S019.txt": "bb1647f2257cd67002c4512ece5460b41256ddf44746910d44929edbea86314e",
+    "S020.txt": "7a89ae97bbed1eceaaf70d4de7f60147cd347c17c9e60ddf826b1b00b418775c",
+    "S021.txt": "f5f3f2a3789e907f740f46b750ee48599a2138277f047f84c12b72f1c0e090f5",
+    "S022.txt": "0327a9ba2edf8e0ae53d25ab5fb3f06e43354c2cd22ffa6c6db737f462493040",
+    "S023.txt": "3e7c84390f21f37f20abc5c0fb9e07d86b1ddb9058fba3f6c4c9d4e6aa89105b",
+    "S024.txt": "6a4c12c057f2027881d180db057db02612a4621f1fa2e2fc4e569a99ed1907f7",
+    "S025.txt": "04701c1aab1b38d8b6489a6650cdca4723cdf4f4dcc1ac15bd6c0ff74f4e241f",
+    "S026.txt": "b96546c6136632b70fd80f24924818afc7d18e6c93b66ba26c7d309687a37156",
+    "S027.txt": "1eb3862fb041b14b5dd5739270a9b5f8b5366cd1fd1173091e8daded4aef6875",
+    "S028.txt": "c64bde91292326815b4786247b36c6ca003f2c1c37dd004e09c9086f764673c3",
+    "S029.txt": "6e283239b6f5212d6a3423c3b65a1011527bd1546c6ec58d5828845b9959b920",
+    "S030.txt": "6ebefb52650b682d1f901fa8711022a8bec963441ba722ea953561231558a9c2",
+    "S031.txt": "8e9d7a7a35fcab2e14ba1c27ff152e40ddaa20e4d37f2d65d587437e408242c0",
+    "S032.txt": "3b02e8fb56d2078f212622f12da2f70991959986adfffadae2598d13b240eb6c",
+    "S033.txt": "09074f4e6fe8025056a5ac90ceffd46125d168a23779c7be5bfdf4750de59eaf",
+    "S034.txt": "89776ca6be8680d7b23401b2bc52330e80af3614809f82665e68b2c24f25d70e",
+    "S035.txt": "d0e827cab2cc63c3b3c3237f5a137bd39c950252285da91500cbe1a2626dbf9b",
+    "S036.txt": "d33337ec65e14d84ef9e1bac0f239633c1c62084aba1ec8a18c4e01adebaed1c",
+    "S037.txt": "a91143f2572b3223d3637aed1e28a0489ec9127ff42e6feb7c188c3b8daca5f7",
+    "S038.txt": "f66bdfec639e3f5fa78b22152b51355431026a86e7f2efdf4b50125b0a28f285",
+    "S039.txt": "8a5318f80a9ebf75901f449fdcbd3927cd0c4141f8c28995c001fcd56de5d1e2",
+    "author_SHA256SUMS": "4714197f84324dbfff9adfabf77d193efbcc08a1501f277370ac6328e00b90f8"
+  },
+  "examples": {
+    "S000": {
+      "argv": [
+        "-I",
+        "-B",
+        "ramp_range.py",
+        "--lower",
+        "0.28",
+        "--upper",
+        "0.28025",
+        "--width",
+        ".00025",
+        "--gain",
+        "6.75",
+        "--polar",
+        "576",
+        "--latitudes",
+        "576",
+        "--azimuths",
+        "1152",
+        "--cut-bins",
+        "192",
+        "--require-all"
+      ],
+      "c": [
+        "0.28",
+        "0.28025"
+      ],
+      "expected_exit": 0,
+      "part": "S000",
+      "row": 1,
+      "sha256": "ee03cbd86796d9c81a1683b9f8ff029cd3ff227806494779b20d36b2ff603287"
+    },
+    "S001": {
+      "argv": [
+        "-I",
+        "-B",
+        "ramp_range.py",
+        "--lower",
+        "0.28025",
+        "--upper",
+        "0.2805",
+        "--width",
+        ".00025",
+        "--gain",
+        "6.75",
+        "--polar",
+        "576",
+        "--latitudes",
+        "576",
+        "--azimuths",
+        "1152",
+        "--cut-bins",
+        "192",
+        "--require-all"
+      ],
+      "c": [
+        "0.28025",
+        "0.2805"
+      ],
+      "expected_exit": 0,
+      "part": "S001",
+      "row": 1,
+      "sha256": "1ee6736d1085cd1396a5ab11699aec8a8404ed053fc89d18c9148a4c1f2a70a6"
+    },
+    "S002": {
+      "argv": [
+        "-I",
+        "-B",
+        "ramp_range.py",
+        "--lower",
+        "0.2805",
+        "--upper",
+        "0.28075",
+        "--width",
+        ".00025",
+        "--gain",
+        "6.75",
+        "--polar",
+        "576",
+        "--latitudes",
+        "576",
+        "--azimuths",
+        "1152",
+        "--cut-bins",
+        "192",
+        "--require-all"
+      ],
+      "c": [
+        "0.2805",
+        "0.28075"
+      ],
+      "expected_exit": 0,
+      "part": "S002",
+      "row": 1,
+      "sha256": "fde8e509a6114d4654cfc98ba7efb2761b08773a2c8b8f582d1ad533d1d97c93"
+    },
+    "S003": {
+      "argv": [
+        "-I",
+        "-B",
+        "ramp_range.py",
+        "--lower",
+        "0.28075",
+        "--upper",
+        "0.281",
+        "--width",
+        ".00025",
+        "--gain",
+        "6.75",
+        "--polar",
+        "576",
+        "--latitudes",
+        "576",
+        "--azimuths",
+        "1152",
+        "--cut-bins",
+        "192",
+        "--require-all"
+      ],
+      "c": [
+        "0.28075",
+        "0.281"
+      ],
+      "expected_exit": 0,
+      "part": "S003",
+      "row": 1,
+      "sha256": "f72194e521fb053f1f401f48ac8ae48ccd1258558df19e16ac11ac4cf7cbb9c4"
+    },
+    "S004": {
+      "argv": [
+        "-I",
+        "-B",
+        "ramp_range.py",
+        "--lower",
+        "0.281",
+        "--upper",
+        "0.28125",
+        "--width",
+        ".00025",
+        "--gain",
+        "6.75",
+        "--polar",
+        "576",
+        "--latitudes",
+        "576",
+        "--azimuths",
+        "1152",
+        "--cut-bins",
+        "192",
+        "--require-all"
+      ],
+      "c": [
+        "0.281",
+        "0.28125"
+      ],
+      "expected_exit": 0,
+      "part": "S004",
+      "row": 1,
+      "sha256": "dc80d413003ec6ad0e3ed9121d166690f74ecca280701f40b9c1d96a460d726e"
+    },
+    "S005": {
+      "argv": [
+        "-I",
+        "-B",
+        "ramp_range.py",
+        "--lower",
+        "0.28125",
+        "--upper",
+        "0.2815",
+        "--width",
+        ".00025",
+        "--gain",
+        "6.75",
+        "--polar",
+        "576",
+        "--latitudes",
+        "576",
+        "--azimuths",
+        "1152",
+        "--cut-bins",
+        "192",
+        "--require-all"
+      ],
+      "c": [
+        "0.28125",
+        "0.2815"
+      ],
+      "expected_exit": 0,
+      "part": "S005",
+      "row": 1,
+      "sha256": "c02197fcae5cc018ef25b1245987f89ff0a968806f11cbc28e427904d191f382"
+    },
+    "S006": {
+      "argv": [
+        "-I",
+        "-B",
+        "ramp_range.py",
+        "--lower",
+        "0.2815",
+        "--upper",
+        "0.28175",
+        "--width",
+        ".00025",
+        "--gain",
+        "6.75",
+        "--polar",
+        "576",
+        "--latitudes",
+        "576",
+        "--azimuths",
+        "1152",
+        "--cut-bins",
+        "192",
+        "--require-all"
+      ],
+      "c": [
+        "0.2815",
+        "0.28175"
+      ],
+      "expected_exit": 0,
+      "part": "S006",
+      "row": 1,
+      "sha256": "6cb997fb1e2a2cc8a08f958bc0528d72cf8b162f880adc36d5a6ce73adaff325"
+    },
+    "S007": {
+      "argv": [
+        "-I",
+        "-B",
+        "ramp_range.py",
+        "--lower",
+        "0.28175",
+        "--upper",
+        "0.282",
+        "--width",
+        ".00025",
+        "--gain",
+        "6.75",
+        "--polar",
+        "576",
+        "--latitudes",
+        "576",
+        "--azimuths",
+        "1152",
+        "--cut-bins",
+        "192",
+        "--require-all"
+      ],
+      "c": [
+        "0.28175",
+        "0.282"
+      ],
+      "expected_exit": 0,
+      "part": "S007",
+      "row": 1,
+      "sha256": "b762105e7043143106850f60686423dc62c0f898815928f1b8ccd08f13a32314"
+    },
+    "S008": {
+      "argv": [
+        "-I",
+        "-B",
+        "ramp_range.py",
+        "--lower",
+        "0.282",
+        "--upper",
+        "0.28225",
+        "--width",
+        ".00025",
+        "--gain",
+        "6.75",
+        "--polar",
+        "576",
+        "--latitudes",
+        "576",
+        "--azimuths",
+        "1152",
+        "--cut-bins",
+        "192",
+        "--require-all"
+      ],
+      "c": [
+        "0.282",
+        "0.28225"
+      ],
+      "expected_exit": 0,
+      "part": "S008",
+      "row": 1,
+      "sha256": "29a5cb96c510bed06169ae6d56406d8e387834e8226fef34cca7130b78d73f2c"
+    },
+    "S009": {
+      "argv": [
+        "-I",
+        "-B",
+        "ramp_range.py",
+        "--lower",
+        "0.28225",
+        "--upper",
+        "0.2825",
+        "--width",
+        ".00025",
+        "--gain",
+        "6.75",
+        "--polar",
+        "576",
+        "--latitudes",
+        "576",
+        "--azimuths",
+        "1152",
+        "--cut-bins",
+        "192",
+        "--require-all"
+      ],
+      "c": [
+        "0.28225",
+        "0.2825"
+      ],
+      "expected_exit": 0,
+      "part": "S009",
+      "row": 1,
+      "sha256": "8bf41ef3c2c804ef32cbb9c1e6a395ffa27c65bfffe395de56b87bf5ae346a24"
+    },
+    "S010": {
+      "argv": [
+        "-I",
+        "-B",
+        "ramp_range.py",
+        "--lower",
+        "0.2825",
+        "--upper",
+        "0.28275",
+        "--width",
+        ".00025",
+        "--gain",
+        "6.75",
+        "--polar",
+        "576",
+        "--latitudes",
+        "576",
+        "--azimuths",
+        "1152",
+        "--cut-bins",
+        "192",
+        "--require-all"
+      ],
+      "c": [
+        "0.2825",
+        "0.28275"
+      ],
+      "expected_exit": 0,
+      "part": "S010",
+      "row": 1,
+      "sha256": "d007f7c2c6719aaa9037f523afa5ba159f9454d99229dd0278625db004cd75be"
+    },
+    "S011": {
+      "argv": [
+        "-I",
+        "-B",
+        "ramp_range.py",
+        "--lower",
+        "0.28275",
+        "--upper",
+        "0.283",
+        "--width",
+        ".00025",
+        "--gain",
+        "6.75",
+        "--polar",
+        "576",
+        "--latitudes",
+        "576",
+        "--azimuths",
+        "1152",
+        "--cut-bins",
+        "192",
+        "--require-all"
+      ],
+      "c": [
+        "0.28275",
+        "0.283"
+      ],
+      "expected_exit": 0,
+      "part": "S011",
+      "row": 1,
+      "sha256": "97caf0c8c7c82a391eb833bd9a0c777e35aa57e00e60007eb31dee5c6c5374ba"
+    },
+    "S012": {
+      "argv": [
+        "-I",
+        "-B",
+        "ramp_range.py",
+        "--lower",
+        "0.283",
+        "--upper",
+        "0.28325",
+        "--width",
+        ".00025",
+        "--gain",
+        "6.75",
+        "--polar",
+        "576",
+        "--latitudes",
+        "576",
+        "--azimuths",
+        "1152",
+        "--cut-bins",
+        "192",
+        "--require-all"
+      ],
+      "c": [
+        "0.283",
+        "0.28325"
+      ],
+      "expected_exit": 0,
+      "part": "S012",
+      "row": 1,
+      "sha256": "5e4ef95240c0ff380dbfa6fcf3a55c5d771ab4002c1af6fe992a3f571762154c"
+    },
+    "S013": {
+      "argv": [
+        "-I",
+        "-B",
+        "ramp_range.py",
+        "--lower",
+        "0.28325",
+        "--upper",
+        "0.2835",
+        "--width",
+        ".00025",
+        "--gain",
+        "6.75",
+        "--polar",
+        "576",
+        "--latitudes",
+        "576",
+        "--azimuths",
+        "1152",
+        "--cut-bins",
+        "192",
+        "--require-all"
+      ],
+      "c": [
+        "0.28325",
+        "0.2835"
+      ],
+      "expected_exit": 0,
+      "part": "S013",
+      "row": 1,
+      "sha256": "393e64a1806351020b30e9e9d819939bd3da85245d55ef2bc3aaa78805e62678"
+    },
+    "S014": {
+      "argv": [
+        "-I",
+        "-B",
+        "ramp_range.py",
+        "--lower",
+        "0.2835",
+        "--upper",
+        "0.28375",
+        "--width",
+        ".00025",
+        "--gain",
+        "6.75",
+        "--polar",
+        "576",
+        "--latitudes",
+        "576",
+        "--azimuths",
+        "1152",
+        "--cut-bins",
+        "192",
+        "--require-all"
+      ],
+      "c": [
+        "0.2835",
+        "0.28375"
+      ],
+      "expected_exit": 0,
+      "part": "S014",
+      "row": 1,
+      "sha256": "9148b82f21cff0107d2f2284aee3e0988b6a5f26b79b35e9c095c8ae225598e2"
+    },
+    "S015": {
+      "argv": [
+        "-I",
+        "-B",
+        "ramp_range.py",
+        "--lower",
+        "0.28375",
+        "--upper",
+        "0.284",
+        "--width",
+        ".00025",
+        "--gain",
+        "6.75",
+        "--polar",
+        "576",
+        "--latitudes",
+        "576",
+        "--azimuths",
+        "1152",
+        "--cut-bins",
+        "192",
+        "--require-all"
+      ],
+      "c": [
+        "0.28375",
+        "0.284"
+      ],
+      "expected_exit": 0,
+      "part": "S015",
+      "row": 1,
+      "sha256": "5c42a81cd9912e042529b53839f2b6fbcecedd39e7fd179bd5fa755de2a83beb"
+    },
+    "S016": {
+      "argv": [
+        "-I",
+        "-B",
+        "ramp_range.py",
+        "--lower",
+        "0.284",
+        "--upper",
+        "0.28425",
+        "--width",
+        ".00025",
+        "--gain",
+        "6.75",
+        "--polar",
+        "576",
+        "--latitudes",
+        "576",
+        "--azimuths",
+        "1152",
+        "--cut-bins",
+        "192",
+        "--require-all"
+      ],
+      "c": [
+        "0.284",
+        "0.28425"
+      ],
+      "expected_exit": 0,
+      "part": "S016",
+      "row": 1,
+      "sha256": "b036f8df8dd9c13b406cf7953f58e380cdba8540a66ef58ab38b7f9aaa0b7cde"
+    },
+    "S017": {
+      "argv": [
+        "-I",
+        "-B",
+        "ramp_range.py",
+        "--lower",
+        "0.28425",
+        "--upper",
+        "0.2845",
+        "--width",
+        ".00025",
+        "--gain",
+        "6.75",
+        "--polar",
+        "576",
+        "--latitudes",
+        "576",
+        "--azimuths",
+        "1152",
+        "--cut-bins",
+        "192",
+        "--require-all"
+      ],
+      "c": [
+        "0.28425",
+        "0.2845"
+      ],
+      "expected_exit": 0,
+      "part": "S017",
+      "row": 1,
+      "sha256": "06e2bb1c7b0b3a2d2a18e621a622bfe9c1f044749f8522ccc749a6a38d7563be"
+    },
+    "S018": {
+      "argv": [
+        "-I",
+        "-B",
+        "ramp_range.py",
+        "--lower",
+        "0.2845",
+        "--upper",
+        "0.28475",
+        "--width",
+        ".00025",
+        "--gain",
+        "6.75",
+        "--polar",
+        "576",
+        "--latitudes",
+        "576",
+        "--azimuths",
+        "1152",
+        "--cut-bins",
+        "192",
+        "--require-all"
+      ],
+      "c": [
+        "0.2845",
+        "0.28475"
+      ],
+      "expected_exit": 0,
+      "part": "S018",
+      "row": 1,
+      "sha256": "564e8fbce3dc358ce056ca6704cd360a26993632aa8bfa8da15334c64389960d"
+    },
+    "S019": {
+      "argv": [
+        "-I",
+        "-B",
+        "ramp_range.py",
+        "--lower",
+        "0.28475",
+        "--upper",
+        "0.285",
+        "--width",
+        ".00025",
+        "--gain",
+        "6.75",
+        "--polar",
+        "576",
+        "--latitudes",
+        "576",
+        "--azimuths",
+        "1152",
+        "--cut-bins",
+        "192",
+        "--require-all"
+      ],
+      "c": [
+        "0.28475",
+        "0.285"
+      ],
+      "expected_exit": 0,
+      "part": "S019",
+      "row": 1,
+      "sha256": "bb1647f2257cd67002c4512ece5460b41256ddf44746910d44929edbea86314e"
+    },
+    "S020": {
+      "argv": [
+        "-I",
+        "-B",
+        "ramp_range.py",
+        "--lower",
+        "0.285",
+        "--upper",
+        "0.28525",
+        "--width",
+        ".00025",
+        "--gain",
+        "6.75",
+        "--polar",
+        "576",
+        "--latitudes",
+        "576",
+        "--azimuths",
+        "1152",
+        "--cut-bins",
+        "192",
+        "--require-all"
+      ],
+      "c": [
+        "0.285",
+        "0.28525"
+      ],
+      "expected_exit": 0,
+      "part": "S020",
+      "row": 1,
+      "sha256": "7a89ae97bbed1eceaaf70d4de7f60147cd347c17c9e60ddf826b1b00b418775c"
+    },
+    "S021": {
+      "argv": [
+        "-I",
+        "-B",
+        "ramp_range.py",
+        "--lower",
+        "0.28525",
+        "--upper",
+        "0.2855",
+        "--width",
+        ".00025",
+        "--gain",
+        "6.75",
+        "--polar",
+        "576",
+        "--latitudes",
+        "576",
+        "--azimuths",
+        "1152",
+        "--cut-bins",
+        "192",
+        "--require-all"
+      ],
+      "c": [
+        "0.28525",
+        "0.2855"
+      ],
+      "expected_exit": 0,
+      "part": "S021",
+      "row": 1,
+      "sha256": "f5f3f2a3789e907f740f46b750ee48599a2138277f047f84c12b72f1c0e090f5"
+    },
+    "S022": {
+      "argv": [
+        "-I",
+        "-B",
+        "ramp_range.py",
+        "--lower",
+        "0.2855",
+        "--upper",
+        "0.28575",
+        "--width",
+        ".00025",
+        "--gain",
+        "6.75",
+        "--polar",
+        "576",
+        "--latitudes",
+        "576",
+        "--azimuths",
+        "1152",
+        "--cut-bins",
+        "192",
+        "--require-all"
+      ],
+      "c": [
+        "0.2855",
+        "0.28575"
+      ],
+      "expected_exit": 0,
+      "part": "S022",
+      "row": 1,
+      "sha256": "0327a9ba2edf8e0ae53d25ab5fb3f06e43354c2cd22ffa6c6db737f462493040"
+    },
+    "S023": {
+      "argv": [
+        "-I",
+        "-B",
+        "ramp_range.py",
+        "--lower",
+        "0.28575",
+        "--upper",
+        "0.286",
+        "--width",
+        ".00025",
+        "--gain",
+        "6.75",
+        "--polar",
+        "576",
+        "--latitudes",
+        "576",
+        "--azimuths",
+        "1152",
+        "--cut-bins",
+        "192",
+        "--require-all"
+      ],
+      "c": [
+        "0.28575",
+        "0.286"
+      ],
+      "expected_exit": 0,
+      "part": "S023",
+      "row": 1,
+      "sha256": "3e7c84390f21f37f20abc5c0fb9e07d86b1ddb9058fba3f6c4c9d4e6aa89105b"
+    },
+    "S024": {
+      "argv": [
+        "-I",
+        "-B",
+        "ramp_range.py",
+        "--lower",
+        "0.286",
+        "--upper",
+        "0.28625",
+        "--width",
+        ".00025",
+        "--gain",
+        "6.75",
+        "--polar",
+        "576",
+        "--latitudes",
+        "576",
+        "--azimuths",
+        "1152",
+        "--cut-bins",
+        "192",
+        "--require-all"
+      ],
+      "c": [
+        "0.286",
+        "0.28625"
+      ],
+      "expected_exit": 0,
+      "part": "S024",
+      "row": 1,
+      "sha256": "6a4c12c057f2027881d180db057db02612a4621f1fa2e2fc4e569a99ed1907f7"
+    },
+    "S025": {
+      "argv": [
+        "-I",
+        "-B",
+        "ramp_range.py",
+        "--lower",
+        "0.28625",
+        "--upper",
+        "0.2865",
+        "--width",
+        ".00025",
+        "--gain",
+        "6.75",
+        "--polar",
+        "576",
+        "--latitudes",
+        "576",
+        "--azimuths",
+        "1152",
+        "--cut-bins",
+        "192",
+        "--require-all"
+      ],
+      "c": [
+        "0.28625",
+        "0.2865"
+      ],
+      "expected_exit": 0,
+      "part": "S025",
+      "row": 1,
+      "sha256": "04701c1aab1b38d8b6489a6650cdca4723cdf4f4dcc1ac15bd6c0ff74f4e241f"
+    },
+    "S026": {
+      "argv": [
+        "-I",
+        "-B",
+        "ramp_range.py",
+        "--lower",
+        "0.2865",
+        "--upper",
+        "0.28675",
+        "--width",
+        ".00025",
+        "--gain",
+        "6.75",
+        "--polar",
+        "576",
+        "--latitudes",
+        "576",
+        "--azimuths",
+        "1152",
+        "--cut-bins",
+        "192",
+        "--require-all"
+      ],
+      "c": [
+        "0.2865",
+        "0.28675"
+      ],
+      "expected_exit": 0,
+      "part": "S026",
+      "row": 1,
+      "sha256": "b96546c6136632b70fd80f24924818afc7d18e6c93b66ba26c7d309687a37156"
+    },
+    "S027": {
+      "argv": [
+        "-I",
+        "-B",
+        "ramp_range.py",
+        "--lower",
+        "0.28675",
+        "--upper",
+        "0.287",
+        "--width",
+        ".00025",
+        "--gain",
+        "6.75",
+        "--polar",
+        "576",
+        "--latitudes",
+        "576",
+        "--azimuths",
+        "1152",
+        "--cut-bins",
+        "192",
+        "--require-all"
+      ],
+      "c": [
+        "0.28675",
+        "0.287"
+      ],
+      "expected_exit": 0,
+      "part": "S027",
+      "row": 1,
+      "sha256": "1eb3862fb041b14b5dd5739270a9b5f8b5366cd1fd1173091e8daded4aef6875"
+    },
+    "S028": {
+      "argv": [
+        "-I",
+        "-B",
+        "ramp_range.py",
+        "--lower",
+        "0.287",
+        "--upper",
+        "0.28725",
+        "--width",
+        ".00025",
+        "--gain",
+        "6.75",
+        "--polar",
+        "576",
+        "--latitudes",
+        "576",
+        "--azimuths",
+        "1152",
+        "--cut-bins",
+        "192",
+        "--require-all"
+      ],
+      "c": [
+        "0.287",
+        "0.28725"
+      ],
+      "expected_exit": 0,
+      "part": "S028",
+      "row": 1,
+      "sha256": "c64bde91292326815b4786247b36c6ca003f2c1c37dd004e09c9086f764673c3"
+    },
+    "S029": {
+      "argv": [
+        "-I",
+        "-B",
+        "ramp_range.py",
+        "--lower",
+        "0.28725",
+        "--upper",
+        "0.2875",
+        "--width",
+        ".00025",
+        "--gain",
+        "6.75",
+        "--polar",
+        "576",
+        "--latitudes",
+        "576",
+        "--azimuths",
+        "1152",
+        "--cut-bins",
+        "192",
+        "--require-all"
+      ],
+      "c": [
+        "0.28725",
+        "0.2875"
+      ],
+      "expected_exit": 0,
+      "part": "S029",
+      "row": 1,
+      "sha256": "6e283239b6f5212d6a3423c3b65a1011527bd1546c6ec58d5828845b9959b920"
+    },
+    "S030": {
+      "argv": [
+        "-I",
+        "-B",
+        "ramp_range.py",
+        "--lower",
+        "0.2875",
+        "--upper",
+        "0.28775",
+        "--width",
+        ".00025",
+        "--gain",
+        "6.75",
+        "--polar",
+        "576",
+        "--latitudes",
+        "576",
+        "--azimuths",
+        "1152",
+        "--cut-bins",
+        "192",
+        "--require-all"
+      ],
+      "c": [
+        "0.2875",
+        "0.28775"
+      ],
+      "expected_exit": 0,
+      "part": "S030",
+      "row": 1,
+      "sha256": "6ebefb52650b682d1f901fa8711022a8bec963441ba722ea953561231558a9c2"
+    },
+    "S031": {
+      "argv": [
+        "-I",
+        "-B",
+        "ramp_range.py",
+        "--lower",
+        "0.28775",
+        "--upper",
+        "0.288",
+        "--width",
+        ".00025",
+        "--gain",
+        "6.75",
+        "--polar",
+        "576",
+        "--latitudes",
+        "576",
+        "--azimuths",
+        "1152",
+        "--cut-bins",
+        "192",
+        "--require-all"
+      ],
+      "c": [
+        "0.28775",
+        "0.288"
+      ],
+      "expected_exit": 0,
+      "part": "S031",
+      "row": 1,
+      "sha256": "8e9d7a7a35fcab2e14ba1c27ff152e40ddaa20e4d37f2d65d587437e408242c0"
+    },
+    "S032": {
+      "argv": [
+        "-I",
+        "-B",
+        "ramp_range.py",
+        "--lower",
+        "0.288",
+        "--upper",
+        "0.28825",
+        "--width",
+        ".00025",
+        "--gain",
+        "6.75",
+        "--polar",
+        "576",
+        "--latitudes",
+        "576",
+        "--azimuths",
+        "1152",
+        "--cut-bins",
+        "192",
+        "--require-all"
+      ],
+      "c": [
+        "0.288",
+        "0.28825"
+      ],
+      "expected_exit": 0,
+      "part": "S032",
+      "row": 1,
+      "sha256": "3b02e8fb56d2078f212622f12da2f70991959986adfffadae2598d13b240eb6c"
+    },
+    "S033": {
+      "argv": [
+        "-I",
+        "-B",
+        "ramp_range.py",
+        "--lower",
+        "0.28825",
+        "--upper",
+        "0.2885",
+        "--width",
+        ".00025",
+        "--gain",
+        "6.75",
+        "--polar",
+        "576",
+        "--latitudes",
+        "576",
+        "--azimuths",
+        "1152",
+        "--cut-bins",
+        "192",
+        "--require-all"
+      ],
+      "c": [
+        "0.28825",
+        "0.2885"
+      ],
+      "expected_exit": 0,
+      "part": "S033",
+      "row": 1,
+      "sha256": "09074f4e6fe8025056a5ac90ceffd46125d168a23779c7be5bfdf4750de59eaf"
+    },
+    "S034": {
+      "argv": [
+        "-I",
+        "-B",
+        "ramp_range.py",
+        "--lower",
+        "0.2885",
+        "--upper",
+        "0.28875",
+        "--width",
+        ".00025",
+        "--gain",
+        "6.75",
+        "--polar",
+        "576",
+        "--latitudes",
+        "576",
+        "--azimuths",
+        "1152",
+        "--cut-bins",
+        "192",
+        "--require-all"
+      ],
+      "c": [
+        "0.2885",
+        "0.28875"
+      ],
+      "expected_exit": 0,
+      "part": "S034",
+      "row": 1,
+      "sha256": "89776ca6be8680d7b23401b2bc52330e80af3614809f82665e68b2c24f25d70e"
+    },
+    "S035": {
+      "argv": [
+        "-I",
+        "-B",
+        "ramp_range.py",
+        "--lower",
+        "0.28875",
+        "--upper",
+        "0.289",
+        "--width",
+        ".00025",
+        "--gain",
+        "6.75",
+        "--polar",
+        "576",
+        "--latitudes",
+        "576",
+        "--azimuths",
+        "1152",
+        "--cut-bins",
+        "192",
+        "--require-all"
+      ],
+      "c": [
+        "0.28875",
+        "0.289"
+      ],
+      "expected_exit": 0,
+      "part": "S035",
+      "row": 1,
+      "sha256": "d0e827cab2cc63c3b3c3237f5a137bd39c950252285da91500cbe1a2626dbf9b"
+    },
+    "S036": {
+      "argv": [
+        "-I",
+        "-B",
+        "ramp_range.py",
+        "--lower",
+        "0.289",
+        "--upper",
+        "0.28925",
+        "--width",
+        ".00025",
+        "--gain",
+        "6.75",
+        "--polar",
+        "576",
+        "--latitudes",
+        "576",
+        "--azimuths",
+        "1152",
+        "--cut-bins",
+        "192",
+        "--require-all"
+      ],
+      "c": [
+        "0.289",
+        "0.28925"
+      ],
+      "expected_exit": 0,
+      "part": "S036",
+      "row": 1,
+      "sha256": "d33337ec65e14d84ef9e1bac0f239633c1c62084aba1ec8a18c4e01adebaed1c"
+    },
+    "S037": {
+      "argv": [
+        "-I",
+        "-B",
+        "ramp_range.py",
+        "--lower",
+        "0.28925",
+        "--upper",
+        "0.2895",
+        "--width",
+        ".00025",
+        "--gain",
+        "6.75",
+        "--polar",
+        "576",
+        "--latitudes",
+        "576",
+        "--azimuths",
+        "1152",
+        "--cut-bins",
+        "192",
+        "--require-all"
+      ],
+      "c": [
+        "0.28925",
+        "0.2895"
+      ],
+      "expected_exit": 0,
+      "part": "S037",
+      "row": 1,
+      "sha256": "a91143f2572b3223d3637aed1e28a0489ec9127ff42e6feb7c188c3b8daca5f7"
+    },
+    "S038": {
+      "argv": [
+        "-I",
+        "-B",
+        "ramp_range.py",
+        "--lower",
+        "0.2895",
+        "--upper",
+        "0.28975",
+        "--width",
+        ".00025",
+        "--gain",
+        "6.75",
+        "--polar",
+        "576",
+        "--latitudes",
+        "576",
+        "--azimuths",
+        "1152",
+        "--cut-bins",
+        "192",
+        "--require-all"
+      ],
+      "c": [
+        "0.2895",
+        "0.28975"
+      ],
+      "expected_exit": 0,
+      "part": "S038",
+      "row": 1,
+      "sha256": "f66bdfec639e3f5fa78b22152b51355431026a86e7f2efdf4b50125b0a28f285"
+    },
+    "S039": {
+      "argv": [
+        "-I",
+        "-B",
+        "ramp_range.py",
+        "--lower",
+        "0.28975",
+        "--upper",
+        "0.29",
+        "--width",
+        ".00025",
+        "--gain",
+        "6.75",
+        "--polar",
+        "576",
+        "--latitudes",
+        "576",
+        "--azimuths",
+        "1152",
+        "--cut-bins",
+        "192",
+        "--require-all"
+      ],
+      "c": [
+        "0.28975",
+        "0.29"
+      ],
+      "expected_exit": 0,
+      "part": "S039",
+      "row": 1,
+      "sha256": "8a5318f80a9ebf75901f449fdcbd3927cd0c4141f8c28995c001fcd56de5d1e2"
+    }
+  },
+  "parts": {
+    "S000": {
+      "items": [
+        "S000"
+      ],
+      "sha256": "ee03cbd86796d9c81a1683b9f8ff029cd3ff227806494779b20d36b2ff603287"
+    },
+    "S001": {
+      "items": [
+        "S001"
+      ],
+      "sha256": "1ee6736d1085cd1396a5ab11699aec8a8404ed053fc89d18c9148a4c1f2a70a6"
+    },
+    "S002": {
+      "items": [
+        "S002"
+      ],
+      "sha256": "fde8e509a6114d4654cfc98ba7efb2761b08773a2c8b8f582d1ad533d1d97c93"
+    },
+    "S003": {
+      "items": [
+        "S003"
+      ],
+      "sha256": "f72194e521fb053f1f401f48ac8ae48ccd1258558df19e16ac11ac4cf7cbb9c4"
+    },
+    "S004": {
+      "items": [
+        "S004"
+      ],
+      "sha256": "dc80d413003ec6ad0e3ed9121d166690f74ecca280701f40b9c1d96a460d726e"
+    },
+    "S005": {
+      "items": [
+        "S005"
+      ],
+      "sha256": "c02197fcae5cc018ef25b1245987f89ff0a968806f11cbc28e427904d191f382"
+    },
+    "S006": {
+      "items": [
+        "S006"
+      ],
+      "sha256": "6cb997fb1e2a2cc8a08f958bc0528d72cf8b162f880adc36d5a6ce73adaff325"
+    },
+    "S007": {
+      "items": [
+        "S007"
+      ],
+      "sha256": "b762105e7043143106850f60686423dc62c0f898815928f1b8ccd08f13a32314"
+    },
+    "S008": {
+      "items": [
+        "S008"
+      ],
+      "sha256": "29a5cb96c510bed06169ae6d56406d8e387834e8226fef34cca7130b78d73f2c"
+    },
+    "S009": {
+      "items": [
+        "S009"
+      ],
+      "sha256": "8bf41ef3c2c804ef32cbb9c1e6a395ffa27c65bfffe395de56b87bf5ae346a24"
+    },
+    "S010": {
+      "items": [
+        "S010"
+      ],
+      "sha256": "d007f7c2c6719aaa9037f523afa5ba159f9454d99229dd0278625db004cd75be"
+    },
+    "S011": {
+      "items": [
+        "S011"
+      ],
+      "sha256": "97caf0c8c7c82a391eb833bd9a0c777e35aa57e00e60007eb31dee5c6c5374ba"
+    },
+    "S012": {
+      "items": [
+        "S012"
+      ],
+      "sha256": "5e4ef95240c0ff380dbfa6fcf3a55c5d771ab4002c1af6fe992a3f571762154c"
+    },
+    "S013": {
+      "items": [
+        "S013"
+      ],
+      "sha256": "393e64a1806351020b30e9e9d819939bd3da85245d55ef2bc3aaa78805e62678"
+    },
+    "S014": {
+      "items": [
+        "S014"
+      ],
+      "sha256": "9148b82f21cff0107d2f2284aee3e0988b6a5f26b79b35e9c095c8ae225598e2"
+    },
+    "S015": {
+      "items": [
+        "S015"
+      ],
+      "sha256": "5c42a81cd9912e042529b53839f2b6fbcecedd39e7fd179bd5fa755de2a83beb"
+    },
+    "S016": {
+      "items": [
+        "S016"
+      ],
+      "sha256": "b036f8df8dd9c13b406cf7953f58e380cdba8540a66ef58ab38b7f9aaa0b7cde"
+    },
+    "S017": {
+      "items": [
+        "S017"
+      ],
+      "sha256": "06e2bb1c7b0b3a2d2a18e621a622bfe9c1f044749f8522ccc749a6a38d7563be"
+    },
+    "S018": {
+      "items": [
+        "S018"
+      ],
+      "sha256": "564e8fbce3dc358ce056ca6704cd360a26993632aa8bfa8da15334c64389960d"
+    },
+    "S019": {
+      "items": [
+        "S019"
+      ],
+      "sha256": "bb1647f2257cd67002c4512ece5460b41256ddf44746910d44929edbea86314e"
+    },
+    "S020": {
+      "items": [
+        "S020"
+      ],
+      "sha256": "7a89ae97bbed1eceaaf70d4de7f60147cd347c17c9e60ddf826b1b00b418775c"
+    },
+    "S021": {
+      "items": [
+        "S021"
+      ],
+      "sha256": "f5f3f2a3789e907f740f46b750ee48599a2138277f047f84c12b72f1c0e090f5"
+    },
+    "S022": {
+      "items": [
+        "S022"
+      ],
+      "sha256": "0327a9ba2edf8e0ae53d25ab5fb3f06e43354c2cd22ffa6c6db737f462493040"
+    },
+    "S023": {
+      "items": [
+        "S023"
+      ],
+      "sha256": "3e7c84390f21f37f20abc5c0fb9e07d86b1ddb9058fba3f6c4c9d4e6aa89105b"
+    },
+    "S024": {
+      "items": [
+        "S024"
+      ],
+      "sha256": "6a4c12c057f2027881d180db057db02612a4621f1fa2e2fc4e569a99ed1907f7"
+    },
+    "S025": {
+      "items": [
+        "S025"
+      ],
+      "sha256": "04701c1aab1b38d8b6489a6650cdca4723cdf4f4dcc1ac15bd6c0ff74f4e241f"
+    },
+    "S026": {
+      "items": [
+        "S026"
+      ],
+      "sha256": "b96546c6136632b70fd80f24924818afc7d18e6c93b66ba26c7d309687a37156"
+    },
+    "S027": {
+      "items": [
+        "S027"
+      ],
+      "sha256": "1eb3862fb041b14b5dd5739270a9b5f8b5366cd1fd1173091e8daded4aef6875"
+    },
+    "S028": {
+      "items": [
+        "S028"
+      ],
+      "sha256": "c64bde91292326815b4786247b36c6ca003f2c1c37dd004e09c9086f764673c3"
+    },
+    "S029": {
+      "items": [
+        "S029"
+      ],
+      "sha256": "6e283239b6f5212d6a3423c3b65a1011527bd1546c6ec58d5828845b9959b920"
+    },
+    "S030": {
+      "items": [
+        "S030"
+      ],
+      "sha256": "6ebefb52650b682d1f901fa8711022a8bec963441ba722ea953561231558a9c2"
+    },
+    "S031": {
+      "items": [
+        "S031"
+      ],
+      "sha256": "8e9d7a7a35fcab2e14ba1c27ff152e40ddaa20e4d37f2d65d587437e408242c0"
+    },
+    "S032": {
+      "items": [
+        "S032"
+      ],
+      "sha256": "3b02e8fb56d2078f212622f12da2f70991959986adfffadae2598d13b240eb6c"
+    },
+    "S033": {
+      "items": [
+        "S033"
+      ],
+      "sha256": "09074f4e6fe8025056a5ac90ceffd46125d168a23779c7be5bfdf4750de59eaf"
+    },
+    "S034": {
+      "items": [
+        "S034"
+      ],
+      "sha256": "89776ca6be8680d7b23401b2bc52330e80af3614809f82665e68b2c24f25d70e"
+    },
+    "S035": {
+      "items": [
+        "S035"
+      ],
+      "sha256": "d0e827cab2cc63c3b3c3237f5a137bd39c950252285da91500cbe1a2626dbf9b"
+    },
+    "S036": {
+      "items": [
+        "S036"
+      ],
+      "sha256": "d33337ec65e14d84ef9e1bac0f239633c1c62084aba1ec8a18c4e01adebaed1c"
+    },
+    "S037": {
+      "items": [
+        "S037"
+      ],
+      "sha256": "a91143f2572b3223d3637aed1e28a0489ec9127ff42e6feb7c188c3b8daca5f7"
+    },
+    "S038": {
+      "items": [
+        "S038"
+      ],
+      "sha256": "f66bdfec639e3f5fa78b22152b51355431026a86e7f2efdf4b50125b0a28f285"
+    },
+    "S039": {
+      "items": [
+        "S039"
+      ],
+      "sha256": "8a5318f80a9ebf75901f449fdcbd3927cd0c4141f8c28995c001fcd56de5d1e2"
+    }
+  },
+  "requirements_sha256": "23848681fe80072b30b606f14a841ab789194d229d0fb31912684a5b54aaf685",
+  "verifier_sha256": "53c24c7968e835a52b717974a34efef0dd7bed7c8bc80d5d213d5e6d35d66996"
+}

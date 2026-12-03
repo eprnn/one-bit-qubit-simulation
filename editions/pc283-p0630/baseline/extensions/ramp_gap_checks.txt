@@ -1,0 +1,4 @@
+c=2/5 two pieces with a gap; analytic masses at root bracket low=[1.000481938925088 +/- 2.92e-16], high=[0.9995185345599785 +/- 3.11e-18] PASS
+c=21/50 both pieces meet at switch; analytic masses at root bracket low=[1.000490817890538 +/- 4.02e-16], high=[0.9995086878905376 +/- 1.50e-18] PASS
+full-profile and empty-plateau trial branches PASS
+immediate success, bisection, budget cap, and depth cap PASS

@@ -1,0 +1,4 @@
+scale=1000000000 angular_boxes=96x96x192 cut_bins=32 mass_cells=256 alpha=1
+c=[13/25,13/25] cap_mass=[100014158167/102400000000,125953598847/128000000000] CAP_MASS_BELOW_ONE
+Covered c intervals: 
+The requested interval lacks a complete certificate.

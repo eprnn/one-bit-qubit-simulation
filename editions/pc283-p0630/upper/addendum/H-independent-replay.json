@@ -1,0 +1,185 @@
+{
+  "schema": 1,
+  "band": "H",
+  "verifier_sha256": "53c24c7968e835a52b717974a34efef0dd7bed7c8bc80d5d213d5e6d35d66996",
+  "python": "3.13.18",
+  "packages": {
+    "python-flint": "0.9.0",
+    "numpy": "2.5.5"
+  },
+  "concurrent_workers": 8,
+  "last_box_completed_utc": "2026-12-02T18:20:58.876186+00:00",
+  "runtime_released_utc": "2026-12-02T18:21:51.297223+00:00",
+  "boxes": {
+    "H01-B01": {
+      "exit_status": 0,
+      "stdout_sha256": "120cb5660507a21a36180c2c798ce321ef93b7d31ab25b9a32d8aa769a8b6b59"
+    },
+    "H01-B02": {
+      "exit_status": 0,
+      "stdout_sha256": "c123a3311a478f1fd0a4dbf495d62132b97a9219422d62a3a811c21d9af74e7c"
+    },
+    "H01-B03": {
+      "exit_status": 0,
+      "stdout_sha256": "93dece473dbe617d13ef186ec11e2e370fec0531347c4e731d20576c970dec78"
+    },
+    "H01-B04": {
+      "exit_status": 0,
+      "stdout_sha256": "dcfd85928474b3df5613444226cba90a370fa4e5a79ab7818a58029bfd0a323a"
+    },
+    "H01-B05": {
+      "exit_status": 0,
+      "stdout_sha256": "7a9bf7431795c039199c41cf31dd64a34d75f24cc76389581efe13af53477f6f"
+    },
+    "H02-B01": {
+      "exit_status": 0,
+      "stdout_sha256": "928407bde5d399309b17d0ebc2dcb106ccfbaa130128191ffb61e00f70e3a3cd"
+    },
+    "H02-B02": {
+      "exit_status": 0,
+      "stdout_sha256": "a1936e148616ad1dd7fdb2e6baf1b3a99bedb5aa8cf749b351eda90720df6255"
+    },
+    "H02-B03": {
+      "exit_status": 0,
+      "stdout_sha256": "faa9691109e544432b48c03eefc0d095750e37825127e1cddc93c703fed5892e"
+    },
+    "H02-B04": {
+      "exit_status": 0,
+      "stdout_sha256": "9b4adfdfa66d30f3c67eb69497b5d051ee7981817eecf70e8c9b23f80afa7b54"
+    },
+    "H02-B05": {
+      "exit_status": 0,
+      "stdout_sha256": "69722fe6e06e70b5a877e4a91f4a441e8159e3bab4a30a7c15754647a9eaf691"
+    },
+    "H03-B01": {
+      "exit_status": 0,
+      "stdout_sha256": "0b3acfc52fdf60af9288a32c5f5005d561e54c55c411c42af9184617ddbc912a"
+    },
+    "H03-B02": {
+      "exit_status": 0,
+      "stdout_sha256": "1d05ddbb2c19ae198c6e08d53c6a01a617cde9e07503257997b9a493eb47906c"
+    },
+    "H03-B03": {
+      "exit_status": 0,
+      "stdout_sha256": "4c62d5a1ee44ceffdf7ec90363c53293674911e59502352f3f52ccd25dd35035"
+    },
+    "H03-B04": {
+      "exit_status": 0,
+      "stdout_sha256": "3b6065eed321a62ee16c5da5dcd72b3fc0fdd914b4a393a603048c58b053faab"
+    },
+    "H03-B05": {
+      "exit_status": 0,
+      "stdout_sha256": "b55e3574dae2263620366bb6d89ae5c79fe1e3ecf9c984a6b908b58006653c00"
+    },
+    "H04-B01": {
+      "exit_status": 0,
+      "stdout_sha256": "a4bd1993c6f7620d281bbddda686fb98431743c608979ab8c74a9d2c94cb3da7"
+    },
+    "H04-B02": {
+      "exit_status": 0,
+      "stdout_sha256": "b3ef5e496a85aefd5d6ce056fcdde9268ff40334617ef0c42a51b083622a4fd0"
+    },
+    "H04-B03": {
+      "exit_status": 0,
+      "stdout_sha256": "2259f9eaf5475cfc776b20463c5afa113c8ff3634f470c696f6c4f42c8597258"
+    },
+    "H04-B04": {
+      "exit_status": 0,
+      "stdout_sha256": "1a3f4e9a83c914c231922419690451f2a7e9cef0512a79688a2831499b5499e2"
+    },
+    "H04-B05": {
+      "exit_status": 0,
+      "stdout_sha256": "dd8ee06254229685741e32c0556d72e1121470ad10af7d50587c43b584e0a649"
+    },
+    "H05-B01": {
+      "exit_status": 0,
+      "stdout_sha256": "8619ce744e14c784f006368d31256c250096b87cd8e02a81b8579d548027c9b2"
+    },
+    "H05-B02": {
+      "exit_status": 0,
+      "stdout_sha256": "0df2e8eda0e96d58f9ef670bf3a1a5080fdbf78641f1d496489107d1fe095bb6"
+    },
+    "H05-B03": {
+      "exit_status": 0,
+      "stdout_sha256": "5aa3176e36ad18b1fc5518bfa73787ceb262ee0dd4a046b04bc46527052d0d52"
+    },
+    "H05-B04": {
+      "exit_status": 0,
+      "stdout_sha256": "0371e45f85162f7cf6e59322ebdd627b4f843461d1ff35a79068e092cdce9cf2"
+    },
+    "H05-B05": {
+      "exit_status": 0,
+      "stdout_sha256": "a6b43e03d1fc9d4ca03394d0a74091806ebf8b6a90fa7daee2b99dfaf6d4f873"
+    },
+    "H06-B01": {
+      "exit_status": 0,
+      "stdout_sha256": "40874e29bec34e95b5c8065e50bd5e70dda8430a65b051f15a8fd90f5cf279be"
+    },
+    "H06-B02": {
+      "exit_status": 0,
+      "stdout_sha256": "6f35b5736e0bb894033ffe50041439faf5b1674d1136c1fcbc281cd1cc93d82f"
+    },
+    "H06-B03": {
+      "exit_status": 0,
+      "stdout_sha256": "a0b81678771d436ae41a5f76f4ee58cceaa6aa53e2caf7a494fbd351ae3f1855"
+    },
+    "H06-B04": {
+      "exit_status": 0,
+      "stdout_sha256": "37c2e444e3796f8a4dccc9108acff88d6afb80af7bcf47778860e590cf95ecc4"
+    },
+    "H06-B05": {
+      "exit_status": 0,
+      "stdout_sha256": "a7804a602231f6fe6a144af2941f454ce3539635f439ca0a792d77bc54f5b97c"
+    },
+    "H07-B01": {
+      "exit_status": 0,
+      "stdout_sha256": "be678ff147cabbccaf2d40e7dd0c373fda002f7537893a71fdb8d41d57220619"
+    },
+    "H07-B02": {
+      "exit_status": 0,
+      "stdout_sha256": "16fe0ad3671e79235483f1e7741cb03525584ee4ca9d1b1088f9056bb6bf3d95"
+    },
+    "H07-B03": {
+      "exit_status": 0,
+      "stdout_sha256": "3899e94c07f5348f8b76ed6d853f5d5b8857d99625650c6b4c2e5b237adf24ed"
+    },
+    "H07-B04": {
+      "exit_status": 0,
+      "stdout_sha256": "f8f92292a0d228b02d944a9db8caacbe4d4c606168b1c1a8a0e67944b63245f4"
+    },
+    "H07-B05": {
+      "exit_status": 0,
+      "stdout_sha256": "dc857662c17e2fc4f70603b61a5f126018184341081b1b75056fed4dc786c6d2"
+    },
+    "H08-B01": {
+      "exit_status": 0,
+      "stdout_sha256": "655448fc54caa55925f8873f1b3f1922efc645192b536f89c8427c27c9b5b918"
+    },
+    "H08-B02": {
+      "exit_status": 0,
+      "stdout_sha256": "60a85360913b4f3f99abaed0751ae6720ec96d71cf521f398cfafca8cae673d4"
+    },
+    "H08-B03": {
+      "exit_status": 0,
+      "stdout_sha256": "9953aa7469f8c910d7ef21d2f59ec4b70aecbf84c7c301568b951daf158a9cf0"
+    },
+    "H08-B04": {
+      "exit_status": 0,
+      "stdout_sha256": "7000e83d3e313ace3716d1be7b4cd0efc834d391c8585991a139ab59e9e60e5c"
+    },
+    "H08-B05": {
+      "exit_status": 0,
+      "stdout_sha256": "54bff38baff88937fdc6f8835ee069bdc9caebd009af8029e703a108554508b7"
+    }
+  },
+  "serial_part_stdout_sha256": {
+    "H01": "d5dd804201645e2fd5b578ad79589b06d551a98e624bb7a4a27618ab7ceb7c75",
+    "H02": "ddda6836cd5de050179f92779e10d3bc07990ea28fb1b39075d5d41c7067c430",
+    "H03": "18f95fc767fad1b3f97ded0c7451fbe10f84b26655400e65cff17a0271beae35",
+    "H04": "76734ec995c4c4d3c40698ca33d7bbe759bbc927d0918f25d4985ae75b4e959d",
+    "H05": "d4661032ebc343a262e58e7dc89a8e6e8d5f8ec9585b50515bb6bcd3193bb1a3",
+    "H06": "796c3c238f5e5424c69a8a69fa4663199e3f97c3eaff604d917b57e1c1988d37",
+    "H07": "971c388b12661800427f012f692d85c2308518afd1f204cca5c9637acb517eb9",
+    "H08": "888a1cb7f2ec98461cc2a7f25ce5ae13ec29f358f0f7245892137c4703192f5a"
+  }
+}

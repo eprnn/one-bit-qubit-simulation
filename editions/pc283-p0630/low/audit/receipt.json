@@ -1,0 +1,29 @@
+{
+  "report_sha256": "b4ed685d63665fc490dda6a6aefbb1dbe7029a896441bf3527591042461ff85f",
+  "producer_roster_sha256": "8b6cc8adf9786acfa5fe458700a5a2e43edffe37f8d94aa98efcd3afbe06c96a",
+  "law": "e6a5873a975f8e1698e88a07557bb22d2a741abad531e35eaed8ad4794d58774",
+  "theta": [
+    "0",
+    "1/2"
+  ],
+  "c": [
+    "13/50",
+    "7/25"
+  ],
+  "p": [
+    "63/100",
+    "16/25"
+  ],
+  "matched_leaves": 564,
+  "accepted_results": 564,
+  "matching_archives": 78,
+  "positive_controls": 12,
+  "rejected_controls": 84,
+  "fresh_numerical_replays_by_this_reviewer": 0,
+  "fable_evidence_sha256": {
+    "leaves.json": "2d955b8610873b949a9276d3394c960ad83d1605bfa6e560a32c9f66a52c5cfa",
+    "results.jsonl": "889bce7fe5db8a8eded26630420f5ee492fc4040eae18c450bad19cfdf123dec",
+    "restore.jsonl": "86db0d3815c1816419ebbc6f631d52a8b2dc41b172c67d3e37438a9a37fd1a85",
+    "controls.jsonl": "acce4578e4f24de1d5d02ef1181cea22b71a5b175e06d10b504edacacdbb99ef"
+  }
+}

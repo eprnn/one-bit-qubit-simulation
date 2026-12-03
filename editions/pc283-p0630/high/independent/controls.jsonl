@@ -1,0 +1,256 @@
+{"kind": "original", "name": "c00000_l000.witness.json.gz", "ok": true, "reason": null, "shard": "shard_000_of_016"}
+{"kind": "widen_angle", "name": "c00000_l000.witness.json.gz", "ok": false, "reason": "mode_u_tangent_fail r=0 k=0", "shard": "shard_000_of_016"}
+{"kind": "shift_state", "name": "c00000_l000.witness.json.gz", "ok": false, "reason": "mode_u_tangent_fail r=0 k=0", "shard": "shard_000_of_016"}
+{"kind": "flow_unit", "name": "c00000_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_000_of_016"}
+{"kind": "swap_faces", "name": "c00000_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_000_of_016"}
+{"kind": "scale", "name": "c00000_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_000_of_016"}
+{"kind": "law", "name": "c00000_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_000_of_016"}
+{"kind": "tangent", "name": "c00000_l000.witness.json.gz", "ok": false, "reason": "bad_band_deltas r=0", "shard": "shard_000_of_016"}
+{"kind": "original", "name": "c03504_l001.witness.json.gz", "ok": true, "reason": null, "shard": "shard_000_of_016"}
+{"kind": "widen_angle", "name": "c03504_l001.witness.json.gz", "ok": false, "reason": "mode_s_tangent_fail r=0 k=1", "shard": "shard_000_of_016"}
+{"kind": "shift_state", "name": "c03504_l001.witness.json.gz", "ok": false, "reason": "mode_s_tangent_fail r=0 k=1", "shard": "shard_000_of_016"}
+{"kind": "flow_unit", "name": "c03504_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_000_of_016"}
+{"kind": "swap_faces", "name": "c03504_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_000_of_016"}
+{"kind": "scale", "name": "c03504_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_000_of_016"}
+{"kind": "law", "name": "c03504_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_000_of_016"}
+{"kind": "tangent", "name": "c03504_l001.witness.json.gz", "ok": false, "reason": "bad_band_deltas r=0", "shard": "shard_000_of_016"}
+{"kind": "original", "name": "c00001_l000.witness.json.gz", "ok": true, "reason": null, "shard": "shard_001_of_016"}
+{"kind": "widen_angle", "name": "c00001_l000.witness.json.gz", "ok": false, "reason": "mode_u_tangent_fail r=0 k=0", "shard": "shard_001_of_016"}
+{"kind": "shift_state", "name": "c00001_l000.witness.json.gz", "ok": false, "reason": "mode_u_tangent_fail r=0 k=0", "shard": "shard_001_of_016"}
+{"kind": "flow_unit", "name": "c00001_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_001_of_016"}
+{"kind": "swap_faces", "name": "c00001_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_001_of_016"}
+{"kind": "scale", "name": "c00001_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_001_of_016"}
+{"kind": "law", "name": "c00001_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_001_of_016"}
+{"kind": "tangent", "name": "c00001_l000.witness.json.gz", "ok": false, "reason": "bad_band_deltas r=0", "shard": "shard_001_of_016"}
+{"kind": "original", "name": "c03505_l001.witness.json.gz", "ok": true, "reason": null, "shard": "shard_001_of_016"}
+{"kind": "widen_angle", "name": "c03505_l001.witness.json.gz", "ok": false, "reason": "mode_s_tangent_fail r=0 k=1", "shard": "shard_001_of_016"}
+{"kind": "shift_state", "name": "c03505_l001.witness.json.gz", "ok": false, "reason": "mode_s_tangent_fail r=0 k=1", "shard": "shard_001_of_016"}
+{"kind": "flow_unit", "name": "c03505_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_001_of_016"}
+{"kind": "swap_faces", "name": "c03505_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_001_of_016"}
+{"kind": "scale", "name": "c03505_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_001_of_016"}
+{"kind": "law", "name": "c03505_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_001_of_016"}
+{"kind": "tangent", "name": "c03505_l001.witness.json.gz", "ok": false, "reason": "bad_band_deltas r=0", "shard": "shard_001_of_016"}
+{"kind": "original", "name": "c00002_l000.witness.json.gz", "ok": true, "reason": null, "shard": "shard_002_of_016"}
+{"kind": "widen_angle", "name": "c00002_l000.witness.json.gz", "ok": false, "reason": "mode_u_tangent_fail r=0 k=0", "shard": "shard_002_of_016"}
+{"kind": "shift_state", "name": "c00002_l000.witness.json.gz", "ok": false, "reason": "mode_u_tangent_fail r=0 k=0", "shard": "shard_002_of_016"}
+{"kind": "flow_unit", "name": "c00002_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_002_of_016"}
+{"kind": "swap_faces", "name": "c00002_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_002_of_016"}
+{"kind": "scale", "name": "c00002_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_002_of_016"}
+{"kind": "law", "name": "c00002_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_002_of_016"}
+{"kind": "tangent", "name": "c00002_l000.witness.json.gz", "ok": false, "reason": "bad_band_deltas r=0", "shard": "shard_002_of_016"}
+{"kind": "original", "name": "c03506_l001.witness.json.gz", "ok": true, "reason": null, "shard": "shard_002_of_016"}
+{"kind": "widen_angle", "name": "c03506_l001.witness.json.gz", "ok": false, "reason": "mode_s_tangent_fail r=0 k=1", "shard": "shard_002_of_016"}
+{"kind": "shift_state", "name": "c03506_l001.witness.json.gz", "ok": false, "reason": "mode_s_tangent_fail r=0 k=1", "shard": "shard_002_of_016"}
+{"kind": "flow_unit", "name": "c03506_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_002_of_016"}
+{"kind": "swap_faces", "name": "c03506_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_002_of_016"}
+{"kind": "scale", "name": "c03506_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_002_of_016"}
+{"kind": "law", "name": "c03506_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_002_of_016"}
+{"kind": "tangent", "name": "c03506_l001.witness.json.gz", "ok": false, "reason": "bad_band_deltas r=0", "shard": "shard_002_of_016"}
+{"kind": "original", "name": "c00003_l000.witness.json.gz", "ok": true, "reason": null, "shard": "shard_003_of_016"}
+{"kind": "widen_angle", "name": "c00003_l000.witness.json.gz", "ok": false, "reason": "mode_u_tangent_fail r=0 k=0", "shard": "shard_003_of_016"}
+{"kind": "shift_state", "name": "c00003_l000.witness.json.gz", "ok": false, "reason": "mode_u_tangent_fail r=0 k=0", "shard": "shard_003_of_016"}
+{"kind": "flow_unit", "name": "c00003_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_003_of_016"}
+{"kind": "swap_faces", "name": "c00003_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_003_of_016"}
+{"kind": "scale", "name": "c00003_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_003_of_016"}
+{"kind": "law", "name": "c00003_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_003_of_016"}
+{"kind": "tangent", "name": "c00003_l000.witness.json.gz", "ok": false, "reason": "bad_band_deltas r=0", "shard": "shard_003_of_016"}
+{"kind": "original", "name": "c03507_l001.witness.json.gz", "ok": true, "reason": null, "shard": "shard_003_of_016"}
+{"kind": "widen_angle", "name": "c03507_l001.witness.json.gz", "ok": false, "reason": "mode_s_tangent_fail r=0 k=1", "shard": "shard_003_of_016"}
+{"kind": "shift_state", "name": "c03507_l001.witness.json.gz", "ok": false, "reason": "mode_s_tangent_fail r=0 k=1", "shard": "shard_003_of_016"}
+{"kind": "flow_unit", "name": "c03507_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_003_of_016"}
+{"kind": "swap_faces", "name": "c03507_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_003_of_016"}
+{"kind": "scale", "name": "c03507_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_003_of_016"}
+{"kind": "law", "name": "c03507_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_003_of_016"}
+{"kind": "tangent", "name": "c03507_l001.witness.json.gz", "ok": false, "reason": "bad_band_deltas r=0", "shard": "shard_003_of_016"}
+{"kind": "original", "name": "c00004_l000.witness.json.gz", "ok": true, "reason": null, "shard": "shard_004_of_016"}
+{"kind": "widen_angle", "name": "c00004_l000.witness.json.gz", "ok": false, "reason": "mode_u_tangent_fail r=0 k=0", "shard": "shard_004_of_016"}
+{"kind": "shift_state", "name": "c00004_l000.witness.json.gz", "ok": false, "reason": "mode_u_tangent_fail r=0 k=0", "shard": "shard_004_of_016"}
+{"kind": "flow_unit", "name": "c00004_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_004_of_016"}
+{"kind": "swap_faces", "name": "c00004_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_004_of_016"}
+{"kind": "scale", "name": "c00004_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_004_of_016"}
+{"kind": "law", "name": "c00004_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_004_of_016"}
+{"kind": "tangent", "name": "c00004_l000.witness.json.gz", "ok": false, "reason": "bad_band_deltas r=0", "shard": "shard_004_of_016"}
+{"kind": "original", "name": "c03508_l001.witness.json.gz", "ok": true, "reason": null, "shard": "shard_004_of_016"}
+{"kind": "widen_angle", "name": "c03508_l001.witness.json.gz", "ok": false, "reason": "mode_s_tangent_fail r=0 k=1", "shard": "shard_004_of_016"}
+{"kind": "shift_state", "name": "c03508_l001.witness.json.gz", "ok": false, "reason": "mode_s_tangent_fail r=0 k=1", "shard": "shard_004_of_016"}
+{"kind": "flow_unit", "name": "c03508_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_004_of_016"}
+{"kind": "swap_faces", "name": "c03508_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_004_of_016"}
+{"kind": "scale", "name": "c03508_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_004_of_016"}
+{"kind": "law", "name": "c03508_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_004_of_016"}
+{"kind": "tangent", "name": "c03508_l001.witness.json.gz", "ok": false, "reason": "bad_band_deltas r=0", "shard": "shard_004_of_016"}
+{"kind": "original", "name": "c00005_l000.witness.json.gz", "ok": true, "reason": null, "shard": "shard_005_of_016"}
+{"kind": "widen_angle", "name": "c00005_l000.witness.json.gz", "ok": false, "reason": "mode_u_tangent_fail r=0 k=0", "shard": "shard_005_of_016"}
+{"kind": "shift_state", "name": "c00005_l000.witness.json.gz", "ok": false, "reason": "mode_u_tangent_fail r=0 k=0", "shard": "shard_005_of_016"}
+{"kind": "flow_unit", "name": "c00005_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_005_of_016"}
+{"kind": "swap_faces", "name": "c00005_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_005_of_016"}
+{"kind": "scale", "name": "c00005_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_005_of_016"}
+{"kind": "law", "name": "c00005_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_005_of_016"}
+{"kind": "tangent", "name": "c00005_l000.witness.json.gz", "ok": false, "reason": "bad_band_deltas r=0", "shard": "shard_005_of_016"}
+{"kind": "original", "name": "c03509_l001.witness.json.gz", "ok": true, "reason": null, "shard": "shard_005_of_016"}
+{"kind": "widen_angle", "name": "c03509_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: Midpoint 15707963267949/10000000000000 > pi/2", "shard": "shard_005_of_016"}
+{"kind": "shift_state", "name": "c03509_l001.witness.json.gz", "ok": false, "reason": "mode_s_tangent_fail r=0 k=1", "shard": "shard_005_of_016"}
+{"kind": "flow_unit", "name": "c03509_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_005_of_016"}
+{"kind": "swap_faces", "name": "c03509_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_005_of_016"}
+{"kind": "scale", "name": "c03509_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_005_of_016"}
+{"kind": "law", "name": "c03509_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_005_of_016"}
+{"kind": "tangent", "name": "c03509_l001.witness.json.gz", "ok": false, "reason": "bad_band_deltas r=0", "shard": "shard_005_of_016"}
+{"kind": "original", "name": "c00006_l000.witness.json.gz", "ok": true, "reason": null, "shard": "shard_006_of_016"}
+{"kind": "widen_angle", "name": "c00006_l000.witness.json.gz", "ok": false, "reason": "mode_u_tangent_fail r=0 k=0", "shard": "shard_006_of_016"}
+{"kind": "shift_state", "name": "c00006_l000.witness.json.gz", "ok": false, "reason": "mode_u_tangent_fail r=0 k=0", "shard": "shard_006_of_016"}
+{"kind": "flow_unit", "name": "c00006_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_006_of_016"}
+{"kind": "swap_faces", "name": "c00006_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_006_of_016"}
+{"kind": "scale", "name": "c00006_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_006_of_016"}
+{"kind": "law", "name": "c00006_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_006_of_016"}
+{"kind": "tangent", "name": "c00006_l000.witness.json.gz", "ok": false, "reason": "bad_band_deltas r=0", "shard": "shard_006_of_016"}
+{"kind": "original", "name": "c03494_l001.witness.json.gz", "ok": true, "reason": null, "shard": "shard_006_of_016"}
+{"kind": "widen_angle", "name": "c03494_l001.witness.json.gz", "ok": false, "reason": "mode_s_tangent_fail r=0 k=1", "shard": "shard_006_of_016"}
+{"kind": "shift_state", "name": "c03494_l001.witness.json.gz", "ok": false, "reason": "mode_s_tangent_fail r=0 k=1", "shard": "shard_006_of_016"}
+{"kind": "flow_unit", "name": "c03494_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_006_of_016"}
+{"kind": "swap_faces", "name": "c03494_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_006_of_016"}
+{"kind": "scale", "name": "c03494_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_006_of_016"}
+{"kind": "law", "name": "c03494_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_006_of_016"}
+{"kind": "tangent", "name": "c03494_l001.witness.json.gz", "ok": false, "reason": "bad_band_deltas r=0", "shard": "shard_006_of_016"}
+{"kind": "original", "name": "c00007_l000.witness.json.gz", "ok": true, "reason": null, "shard": "shard_007_of_016"}
+{"kind": "widen_angle", "name": "c00007_l000.witness.json.gz", "ok": false, "reason": "mode_u_tangent_fail r=0 k=0", "shard": "shard_007_of_016"}
+{"kind": "shift_state", "name": "c00007_l000.witness.json.gz", "ok": false, "reason": "mode_u_tangent_fail r=0 k=0", "shard": "shard_007_of_016"}
+{"kind": "flow_unit", "name": "c00007_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_007_of_016"}
+{"kind": "swap_faces", "name": "c00007_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_007_of_016"}
+{"kind": "scale", "name": "c00007_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_007_of_016"}
+{"kind": "law", "name": "c00007_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_007_of_016"}
+{"kind": "tangent", "name": "c00007_l000.witness.json.gz", "ok": false, "reason": "bad_band_deltas r=0", "shard": "shard_007_of_016"}
+{"kind": "original", "name": "c03495_l001.witness.json.gz", "ok": true, "reason": null, "shard": "shard_007_of_016"}
+{"kind": "widen_angle", "name": "c03495_l001.witness.json.gz", "ok": false, "reason": "mode_s_tangent_fail r=0 k=1", "shard": "shard_007_of_016"}
+{"kind": "shift_state", "name": "c03495_l001.witness.json.gz", "ok": false, "reason": "mode_s_tangent_fail r=0 k=1", "shard": "shard_007_of_016"}
+{"kind": "flow_unit", "name": "c03495_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_007_of_016"}
+{"kind": "swap_faces", "name": "c03495_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_007_of_016"}
+{"kind": "scale", "name": "c03495_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_007_of_016"}
+{"kind": "law", "name": "c03495_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_007_of_016"}
+{"kind": "tangent", "name": "c03495_l001.witness.json.gz", "ok": false, "reason": "bad_band_deltas r=0", "shard": "shard_007_of_016"}
+{"kind": "original", "name": "c00008_l000.witness.json.gz", "ok": true, "reason": null, "shard": "shard_008_of_016"}
+{"kind": "widen_angle", "name": "c00008_l000.witness.json.gz", "ok": false, "reason": "mode_u_tangent_fail r=0 k=0", "shard": "shard_008_of_016"}
+{"kind": "shift_state", "name": "c00008_l000.witness.json.gz", "ok": false, "reason": "mode_u_tangent_fail r=0 k=0", "shard": "shard_008_of_016"}
+{"kind": "flow_unit", "name": "c00008_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_008_of_016"}
+{"kind": "swap_faces", "name": "c00008_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_008_of_016"}
+{"kind": "scale", "name": "c00008_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_008_of_016"}
+{"kind": "law", "name": "c00008_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_008_of_016"}
+{"kind": "tangent", "name": "c00008_l000.witness.json.gz", "ok": false, "reason": "bad_band_deltas r=0", "shard": "shard_008_of_016"}
+{"kind": "original", "name": "c03496_l001.witness.json.gz", "ok": true, "reason": null, "shard": "shard_008_of_016"}
+{"kind": "widen_angle", "name": "c03496_l001.witness.json.gz", "ok": false, "reason": "mode_s_tangent_fail r=0 k=1", "shard": "shard_008_of_016"}
+{"kind": "shift_state", "name": "c03496_l001.witness.json.gz", "ok": false, "reason": "mode_s_tangent_fail r=0 k=1", "shard": "shard_008_of_016"}
+{"kind": "flow_unit", "name": "c03496_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_008_of_016"}
+{"kind": "swap_faces", "name": "c03496_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_008_of_016"}
+{"kind": "scale", "name": "c03496_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_008_of_016"}
+{"kind": "law", "name": "c03496_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_008_of_016"}
+{"kind": "tangent", "name": "c03496_l001.witness.json.gz", "ok": false, "reason": "bad_band_deltas r=0", "shard": "shard_008_of_016"}
+{"kind": "original", "name": "c00009_l000.witness.json.gz", "ok": true, "reason": null, "shard": "shard_009_of_016"}
+{"kind": "widen_angle", "name": "c00009_l000.witness.json.gz", "ok": false, "reason": "mode_u_tangent_fail r=0 k=0", "shard": "shard_009_of_016"}
+{"kind": "shift_state", "name": "c00009_l000.witness.json.gz", "ok": false, "reason": "mode_u_tangent_fail r=0 k=0", "shard": "shard_009_of_016"}
+{"kind": "flow_unit", "name": "c00009_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_009_of_016"}
+{"kind": "swap_faces", "name": "c00009_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_009_of_016"}
+{"kind": "scale", "name": "c00009_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_009_of_016"}
+{"kind": "law", "name": "c00009_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_009_of_016"}
+{"kind": "tangent", "name": "c00009_l000.witness.json.gz", "ok": false, "reason": "bad_band_deltas r=0", "shard": "shard_009_of_016"}
+{"kind": "original", "name": "c03497_l001.witness.json.gz", "ok": true, "reason": null, "shard": "shard_009_of_016"}
+{"kind": "widen_angle", "name": "c03497_l001.witness.json.gz", "ok": false, "reason": "mode_s_tangent_fail r=0 k=1", "shard": "shard_009_of_016"}
+{"kind": "shift_state", "name": "c03497_l001.witness.json.gz", "ok": false, "reason": "mode_s_tangent_fail r=0 k=1", "shard": "shard_009_of_016"}
+{"kind": "flow_unit", "name": "c03497_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_009_of_016"}
+{"kind": "swap_faces", "name": "c03497_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_009_of_016"}
+{"kind": "scale", "name": "c03497_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_009_of_016"}
+{"kind": "law", "name": "c03497_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_009_of_016"}
+{"kind": "tangent", "name": "c03497_l001.witness.json.gz", "ok": false, "reason": "bad_band_deltas r=0", "shard": "shard_009_of_016"}
+{"kind": "original", "name": "c00010_l000.witness.json.gz", "ok": true, "reason": null, "shard": "shard_010_of_016"}
+{"kind": "widen_angle", "name": "c00010_l000.witness.json.gz", "ok": false, "reason": "mode_u_tangent_fail r=0 k=0", "shard": "shard_010_of_016"}
+{"kind": "shift_state", "name": "c00010_l000.witness.json.gz", "ok": false, "reason": "mode_u_tangent_fail r=0 k=0", "shard": "shard_010_of_016"}
+{"kind": "flow_unit", "name": "c00010_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_010_of_016"}
+{"kind": "swap_faces", "name": "c00010_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_010_of_016"}
+{"kind": "scale", "name": "c00010_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_010_of_016"}
+{"kind": "law", "name": "c00010_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_010_of_016"}
+{"kind": "tangent", "name": "c00010_l000.witness.json.gz", "ok": false, "reason": "bad_band_deltas r=0", "shard": "shard_010_of_016"}
+{"kind": "original", "name": "c03498_l001.witness.json.gz", "ok": true, "reason": null, "shard": "shard_010_of_016"}
+{"kind": "widen_angle", "name": "c03498_l001.witness.json.gz", "ok": false, "reason": "mode_s_tangent_fail r=0 k=1", "shard": "shard_010_of_016"}
+{"kind": "shift_state", "name": "c03498_l001.witness.json.gz", "ok": false, "reason": "mode_s_tangent_fail r=0 k=1", "shard": "shard_010_of_016"}
+{"kind": "flow_unit", "name": "c03498_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_010_of_016"}
+{"kind": "swap_faces", "name": "c03498_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_010_of_016"}
+{"kind": "scale", "name": "c03498_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_010_of_016"}
+{"kind": "law", "name": "c03498_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_010_of_016"}
+{"kind": "tangent", "name": "c03498_l001.witness.json.gz", "ok": false, "reason": "bad_band_deltas r=0", "shard": "shard_010_of_016"}
+{"kind": "original", "name": "c00011_l000.witness.json.gz", "ok": true, "reason": null, "shard": "shard_011_of_016"}
+{"kind": "widen_angle", "name": "c00011_l000.witness.json.gz", "ok": false, "reason": "mode_u_tangent_fail r=0 k=0", "shard": "shard_011_of_016"}
+{"kind": "shift_state", "name": "c00011_l000.witness.json.gz", "ok": false, "reason": "mode_u_tangent_fail r=0 k=0", "shard": "shard_011_of_016"}
+{"kind": "flow_unit", "name": "c00011_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_011_of_016"}
+{"kind": "swap_faces", "name": "c00011_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_011_of_016"}
+{"kind": "scale", "name": "c00011_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_011_of_016"}
+{"kind": "law", "name": "c00011_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_011_of_016"}
+{"kind": "tangent", "name": "c00011_l000.witness.json.gz", "ok": false, "reason": "bad_band_deltas r=0", "shard": "shard_011_of_016"}
+{"kind": "original", "name": "c03499_l001.witness.json.gz", "ok": true, "reason": null, "shard": "shard_011_of_016"}
+{"kind": "widen_angle", "name": "c03499_l001.witness.json.gz", "ok": false, "reason": "mode_s_tangent_fail r=0 k=1", "shard": "shard_011_of_016"}
+{"kind": "shift_state", "name": "c03499_l001.witness.json.gz", "ok": false, "reason": "mode_s_tangent_fail r=0 k=1", "shard": "shard_011_of_016"}
+{"kind": "flow_unit", "name": "c03499_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_011_of_016"}
+{"kind": "swap_faces", "name": "c03499_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_011_of_016"}
+{"kind": "scale", "name": "c03499_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_011_of_016"}
+{"kind": "law", "name": "c03499_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_011_of_016"}
+{"kind": "tangent", "name": "c03499_l001.witness.json.gz", "ok": false, "reason": "bad_band_deltas r=0", "shard": "shard_011_of_016"}
+{"kind": "original", "name": "c00012_l000.witness.json.gz", "ok": true, "reason": null, "shard": "shard_012_of_016"}
+{"kind": "widen_angle", "name": "c00012_l000.witness.json.gz", "ok": false, "reason": "mode_u_tangent_fail r=0 k=0", "shard": "shard_012_of_016"}
+{"kind": "shift_state", "name": "c00012_l000.witness.json.gz", "ok": false, "reason": "mode_u_tangent_fail r=0 k=0", "shard": "shard_012_of_016"}
+{"kind": "flow_unit", "name": "c00012_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_012_of_016"}
+{"kind": "swap_faces", "name": "c00012_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_012_of_016"}
+{"kind": "scale", "name": "c00012_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_012_of_016"}
+{"kind": "law", "name": "c00012_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_012_of_016"}
+{"kind": "tangent", "name": "c00012_l000.witness.json.gz", "ok": false, "reason": "bad_band_deltas r=0", "shard": "shard_012_of_016"}
+{"kind": "original", "name": "c03500_l001.witness.json.gz", "ok": true, "reason": null, "shard": "shard_012_of_016"}
+{"kind": "widen_angle", "name": "c03500_l001.witness.json.gz", "ok": false, "reason": "mode_s_tangent_fail r=0 k=1", "shard": "shard_012_of_016"}
+{"kind": "shift_state", "name": "c03500_l001.witness.json.gz", "ok": false, "reason": "mode_s_tangent_fail r=0 k=1", "shard": "shard_012_of_016"}
+{"kind": "flow_unit", "name": "c03500_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_012_of_016"}
+{"kind": "swap_faces", "name": "c03500_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_012_of_016"}
+{"kind": "scale", "name": "c03500_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_012_of_016"}
+{"kind": "law", "name": "c03500_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_012_of_016"}
+{"kind": "tangent", "name": "c03500_l001.witness.json.gz", "ok": false, "reason": "bad_band_deltas r=0", "shard": "shard_012_of_016"}
+{"kind": "original", "name": "c00013_l000.witness.json.gz", "ok": true, "reason": null, "shard": "shard_013_of_016"}
+{"kind": "widen_angle", "name": "c00013_l000.witness.json.gz", "ok": false, "reason": "mode_u_tangent_fail r=0 k=0", "shard": "shard_013_of_016"}
+{"kind": "shift_state", "name": "c00013_l000.witness.json.gz", "ok": false, "reason": "mode_u_tangent_fail r=0 k=0", "shard": "shard_013_of_016"}
+{"kind": "flow_unit", "name": "c00013_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_013_of_016"}
+{"kind": "swap_faces", "name": "c00013_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_013_of_016"}
+{"kind": "scale", "name": "c00013_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_013_of_016"}
+{"kind": "law", "name": "c00013_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_013_of_016"}
+{"kind": "tangent", "name": "c00013_l000.witness.json.gz", "ok": false, "reason": "bad_band_deltas r=0", "shard": "shard_013_of_016"}
+{"kind": "original", "name": "c03501_l001.witness.json.gz", "ok": true, "reason": null, "shard": "shard_013_of_016"}
+{"kind": "widen_angle", "name": "c03501_l001.witness.json.gz", "ok": false, "reason": "mode_s_tangent_fail r=0 k=1", "shard": "shard_013_of_016"}
+{"kind": "shift_state", "name": "c03501_l001.witness.json.gz", "ok": false, "reason": "mode_s_tangent_fail r=0 k=1", "shard": "shard_013_of_016"}
+{"kind": "flow_unit", "name": "c03501_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_013_of_016"}
+{"kind": "swap_faces", "name": "c03501_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_013_of_016"}
+{"kind": "scale", "name": "c03501_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_013_of_016"}
+{"kind": "law", "name": "c03501_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_013_of_016"}
+{"kind": "tangent", "name": "c03501_l001.witness.json.gz", "ok": false, "reason": "bad_band_deltas r=0", "shard": "shard_013_of_016"}
+{"kind": "original", "name": "c00014_l000.witness.json.gz", "ok": true, "reason": null, "shard": "shard_014_of_016"}
+{"kind": "widen_angle", "name": "c00014_l000.witness.json.gz", "ok": false, "reason": "mode_u_tangent_fail r=0 k=0", "shard": "shard_014_of_016"}
+{"kind": "shift_state", "name": "c00014_l000.witness.json.gz", "ok": false, "reason": "mode_u_tangent_fail r=0 k=0", "shard": "shard_014_of_016"}
+{"kind": "flow_unit", "name": "c00014_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_014_of_016"}
+{"kind": "swap_faces", "name": "c00014_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_014_of_016"}
+{"kind": "scale", "name": "c00014_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_014_of_016"}
+{"kind": "law", "name": "c00014_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_014_of_016"}
+{"kind": "tangent", "name": "c00014_l000.witness.json.gz", "ok": false, "reason": "bad_band_deltas r=0", "shard": "shard_014_of_016"}
+{"kind": "original", "name": "c03502_l001.witness.json.gz", "ok": true, "reason": null, "shard": "shard_014_of_016"}
+{"kind": "widen_angle", "name": "c03502_l001.witness.json.gz", "ok": false, "reason": "mode_s_tangent_fail r=0 k=1", "shard": "shard_014_of_016"}
+{"kind": "shift_state", "name": "c03502_l001.witness.json.gz", "ok": false, "reason": "mode_s_tangent_fail r=0 k=1", "shard": "shard_014_of_016"}
+{"kind": "flow_unit", "name": "c03502_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_014_of_016"}
+{"kind": "swap_faces", "name": "c03502_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_014_of_016"}
+{"kind": "scale", "name": "c03502_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_014_of_016"}
+{"kind": "law", "name": "c03502_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_014_of_016"}
+{"kind": "tangent", "name": "c03502_l001.witness.json.gz", "ok": false, "reason": "bad_band_deltas r=0", "shard": "shard_014_of_016"}
+{"kind": "original", "name": "c00015_l000.witness.json.gz", "ok": true, "reason": null, "shard": "shard_015_of_016"}
+{"kind": "widen_angle", "name": "c00015_l000.witness.json.gz", "ok": false, "reason": "mode_u_tangent_fail r=0 k=0", "shard": "shard_015_of_016"}
+{"kind": "shift_state", "name": "c00015_l000.witness.json.gz", "ok": false, "reason": "mode_u_tangent_fail r=0 k=0", "shard": "shard_015_of_016"}
+{"kind": "flow_unit", "name": "c00015_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_015_of_016"}
+{"kind": "swap_faces", "name": "c00015_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_015_of_016"}
+{"kind": "scale", "name": "c00015_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_015_of_016"}
+{"kind": "law", "name": "c00015_l000.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_015_of_016"}
+{"kind": "tangent", "name": "c00015_l000.witness.json.gz", "ok": false, "reason": "bad_band_deltas r=0", "shard": "shard_015_of_016"}
+{"kind": "original", "name": "c03503_l001.witness.json.gz", "ok": true, "reason": null, "shard": "shard_015_of_016"}
+{"kind": "widen_angle", "name": "c03503_l001.witness.json.gz", "ok": false, "reason": "mode_s_tangent_fail r=0 k=1", "shard": "shard_015_of_016"}
+{"kind": "shift_state", "name": "c03503_l001.witness.json.gz", "ok": false, "reason": "mode_s_tangent_fail r=0 k=1", "shard": "shard_015_of_016"}
+{"kind": "flow_unit", "name": "c03503_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_015_of_016"}
+{"kind": "swap_faces", "name": "c03503_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_015_of_016"}
+{"kind": "scale", "name": "c03503_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_015_of_016"}
+{"kind": "law", "name": "c03503_l001.witness.json.gz", "ok": false, "reason": "exception: AssertionError: ", "shard": "shard_015_of_016"}
+{"kind": "tangent", "name": "c03503_l001.witness.json.gz", "ok": false, "reason": "bad_band_deltas r=0", "shard": "shard_015_of_016"}

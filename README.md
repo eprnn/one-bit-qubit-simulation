@@ -1,3 +1,13 @@
+# One-bit simulation of projective measurements on entangled qubit pairs
+
+For a known pure two-qubit state whose larger squared Schmidt coefficient is **p ≥ 63/100**, shared randomness and at most one classical bit from Alice to Bob suffice to reproduce the joint Born probabilities for every pair of local binary projective measurements. The new lower band uses a correlated pair of proposed directions. This sufficient condition leaves the interval 1/2 < p < 63/100 open in this work.
+
+The [3 December 2026 proof companion](editions/pc283-p0630/README.md) contains the proof, source and replay records. From this checkout, run `python3 -B editions/pc283-p0630/review.py` to check the compact evidence. The [signed edition and witness archives](https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-p0630-v1) support a complete numerical replay. The edition applies Apache License 2.0 to original code and CC BY 4.0 to original proof, documentation and results, with the enclosed credits and third-party notices.
+
+## Earlier edition
+
+The account below describes the earlier p ≥ 0.66 result and includes the subsequently confirmed Gemini app attribution. The original signed account is at [commit 560b597](https://github.com/eprnn/one-bit-qubit-simulation/tree/560b59755ac4141589e98e7ae7c3bffb888ce98a).
+
 # Exact one-bit simulation of pure two-qubit states for $p\ge 0.66$
 
 For a known pure two-qubit state whose larger squared Schmidt coefficient is $p\ge 33/50=0.66$, Alice and Bob can reproduce the exact joint Born probabilities for every pair of local projective measurements using shared randomness and one classical bit from Alice to Bob. The parties know the state and work in its Schmidt bases. Their shared randomness is independent of the measurement settings. This is a partial result for Physics Commons problem PC-283. [Problem statement](https://openrsi.foundation/openrsi-physics/#commons/p/PC-283) · [Protocol and proof](original/PROOF.md)
@@ -46,7 +56,7 @@ The accompanying Lean 4.24 supplement checks the rational joins, four finite Hal
 
 Erno Pirinen directed the investigation. The research used the following AI systems.
 
-- A Google Gemini research agent suggested testing distinct proposal distributions for the original protocol. The original record does not identify its precise model version. Google Gemini 4 Neon proposed the positive-part first law, corrected its Hall bound, and proposed the ramp-and-plateau backup with candidate gains. [Positive-part contribution](extensions/positivepart_README.md) · [Ramp contribution](extensions/ramp_README.md)
+- Google Gemini 4 Neon, in the Gemini app, suggested testing two distinct shared-direction distributions for the original protocol. Google Gemini 4 Neon proposed the positive-part first law, corrected its Hall bound, and proposed the ramp-and-plateau backup with candidate gains. [Positive-part contribution](extensions/positivepart_README.md) · [Ramp contribution](extensions/ramp_README.md)
 - OpenAI GPT-6.2 Sol developed the weighted and clipped certificates, implemented the positive-part and ramp certificates, and closed the gap between 0.70 and 0.71. OpenAI GPT-6.2 Astra directed the integration and reviewed the all-settings proof, parameter joins and interval bounds. The weighted, clipped and positive-part reviews checked separately derived angular enclosures. The ramp review audited the source, tested branches and replayed the certificate. [Original protocol](original/PROOF.md) · [Gap calculation](extensions/ramp_gap_README.md)
 - Anthropic Claude Opus 5.5 checked the weighted Hall margin at $p=0.83$ and the raw-proposal positivity boundary near $p=0.778$. Anthropic Claude Fable 5.2 independently examined the earlier argument and tested its Hall margins on a numerical grid. Fable 5.2 also selected the gains and ran the outward-rounded checks for the six new bands. A DeepSeek V4.1 Flash literature check compared the prior exact result, numerical studies and work with nonsignalling resources. [Original attribution](original/README.md)
 

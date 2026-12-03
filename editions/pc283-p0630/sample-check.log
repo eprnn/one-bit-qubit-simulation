@@ -1,0 +1,2 @@
+{"arcs_f0": 106611, "arcs_f1": 106906, "base_edges": 108373, "c_a": "27/100", "c_b": "11/40", "elapsed_s": 2.593, "n_tent_bands": 0, "nodes": 610, "pivot_band": 3, "pivot_split": 9, "th_a": "37/200", "th_b": "19/100"}
+Accepted both faces on low cell-0018-rc1c0a1.zip and high shard_000_of_016/c00000_l000.witness.json.gz.

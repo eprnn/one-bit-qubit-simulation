@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "source_export_sha256": "1d52a88e8576c4ee137083fc44400be6582f9521001086d251697221ad228efa",
+  "manifest_sha256": "eb84aa8ab961d0a1fe6c5b535a8451ae151b7d4e17b92c99c4c4b0cfaa836dc3",
+  "verifier_sha256": "53c24c7968e835a52b717974a34efef0dd7bed7c8bc80d5d213d5e6d35d66996",
+  "parts": {
+    "F1": {
+      "exit_status": 0,
+      "matched_reference": true,
+      "stdout_sha256": "79c9fccf81ab754186cbe7e3a52b2674c7fd9787e9702c62a11a172cbb05e830",
+      "reference_sha256": "79c9fccf81ab754186cbe7e3a52b2674c7fd9787e9702c62a11a172cbb05e830"
+    },
+    "F2": {
+      "exit_status": 0,
+      "matched_reference": true,
+      "stdout_sha256": "8df77f13d4c0585081cfc5a3b2adc573a0ac8eb9c771e88ec1f2295f8f43bb80",
+      "reference_sha256": "8df77f13d4c0585081cfc5a3b2adc573a0ac8eb9c771e88ec1f2295f8f43bb80"
+    },
+    "F3": {
+      "exit_status": 0,
+      "matched_reference": true,
+      "stdout_sha256": "ac3d6e3695c9ab02db31c079882a705c08702c53b6accb7b7d8074bce77d887f",
+      "reference_sha256": "ac3d6e3695c9ab02db31c079882a705c08702c53b6accb7b7d8074bce77d887f"
+    },
+    "F4": {
+      "exit_status": 0,
+      "matched_reference": true,
+      "stdout_sha256": "25b1b6c86ecb4dcdcd93b739c04281bd10b2cf7b01e97bb464238c31736c0e33",
+      "reference_sha256": "25b1b6c86ecb4dcdcd93b739c04281bd10b2cf7b01e97bb464238c31736c0e33"
+    },
+    "G1": {
+      "exit_status": 0,
+      "matched_reference": true,
+      "stdout_sha256": "61d2eb6ba04ef86a40dfaa5a3f518f0d4e5fbc669e3e1cfebf9cd51f909221c7",
+      "reference_sha256": "61d2eb6ba04ef86a40dfaa5a3f518f0d4e5fbc669e3e1cfebf9cd51f909221c7"
+    },
+    "G2": {
+      "exit_status": 0,
+      "matched_reference": true,
+      "stdout_sha256": "ca8b635c3d601de3bfe99bd146f0e46021acc0c496ca88649a0f1bd6a07744d1",
+      "reference_sha256": "ca8b635c3d601de3bfe99bd146f0e46021acc0c496ca88649a0f1bd6a07744d1"
+    },
+    "G3": {
+      "exit_status": 0,
+      "matched_reference": true,
+      "stdout_sha256": "600d42b5de56ab641f4f2554f0125339adaab0c8197f1b76577bb3e9ce3fb407",
+      "reference_sha256": "600d42b5de56ab641f4f2554f0125339adaab0c8197f1b76577bb3e9ce3fb407"
+    },
+    "G4": {
+      "exit_status": 0,
+      "matched_reference": true,
+      "stdout_sha256": "77624e424b62f5ece3fafe4cb1b1f984a5192c3915b69eb6d1223346845de7a6",
+      "reference_sha256": "77624e424b62f5ece3fafe4cb1b1f984a5192c3915b69eb6d1223346845de7a6"
+    }
+  }
+}

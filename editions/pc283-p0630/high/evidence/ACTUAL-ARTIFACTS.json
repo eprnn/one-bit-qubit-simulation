@@ -1,0 +1,217 @@
+{
+  "complete_closed_structural_cover": true,
+  "independent_numerical_replays_this_run": 0,
+  "independent_structural_ledger_sha256": "36eee3df66d34b522ea068d84ab57cb94d37b368358c4a2dcdf8b2aa29563de3",
+  "pinned_source_files": {
+    "src/arb_fstar_exact.py": "7e8c1b6ffb85edd04899566a663e32f3fe044c586dcd9fd16e50754d0c1517c3",
+    "src/arb_fstar_shifted.py": "81259236f43cb46344a4d3533667e7aa9a4eadd8a925167d9646cca81c437998",
+    "src/candidate.json": "e6a5873a975f8e1698e88a07557bb22d2a741abad531e35eaed8ad4794d58774",
+    "src/certify_p610_box2d_twoface.py": "d99fd26df8f571472afdf28058e42b54b507409b5cc484eb367d7d6a9036dd03",
+    "src/flow.cpp": "20c19161850218d51fe6f12ac5f475d3d58f399172f28ee8ceaa83e9f53a26c0",
+    "src/replay_p610_box2d_witness.py": "5e82253317025271a1019f26414d48897d0f713eaf7dafbf48056a24ff7d7df8",
+    "src/slabs_hiangle_v2.json": "52ac18834c8373a4cee315809fbb461632b1ceb1a1f50c44bedcfe7da620ff9d",
+    "src/tile_q630_hiangle.py": "c741eb8e344bcc473c8fd2adee5144813aeaf341b2a28a895668c0d1c4bfbba2",
+    "src/verify_box2d_union.py": "38d84e172824c087fb7332a059ca4ee50a5f85b11217535bf3521779bfa34e65",
+    "verify_q630_hiangle_offvm.py": "9c13af97b443fe70990c80daf918c8a1ecc2bfa07bd350513d4297830c0ba14a"
+  },
+  "producer_reported_leaf_replays": 5832,
+  "source_bundle_sha256": "88a0bb9888dc36da0d67e56da7e5c8c760170d2f4e63e67c92d1d699402f906d",
+  "status": "independent whole archive digests and complete structural cover; no numeric receipt",
+  "structural_decoded_node_samples": 90,
+  "tar_snapshot": {
+    "shard_000_of_016": {
+      "bytes": 391772160,
+      "file_identity": [
+        31,
+        682104113,
+        391772160,
+        1796269568188295038,
+        1796269568188295038
+      ],
+      "roster_sha256": "db75bcd9c78fdc3951b50e2cc10a4b4b2023dbc2f2576f53601686fbcd420ba6",
+      "sha256": "402d5cf5e3d84a4ef85de987be2b505cfe5e23a1788a91d5d871c0f8eb0de499"
+    },
+    "shard_001_of_016": {
+      "bytes": 391639040,
+      "file_identity": [
+        31,
+        682106227,
+        391639040,
+        1796270470543119819,
+        1796270470543119819
+      ],
+      "roster_sha256": "ef1174997059e7f21fa82a85a8ca8eb05bfdb14059ac4e5b5cf0617f1671ec43",
+      "sha256": "f9080f6c9a330dd400dd797c547cedd7a38f5a573577b6dc8f8cd71137cc1328"
+    },
+    "shard_002_of_016": {
+      "bytes": 393779200,
+      "file_identity": [
+        31,
+        682106887,
+        393779200,
+        1796270806266821020,
+        1796270806266821020
+      ],
+      "roster_sha256": "caa6f3dc95022074acd5e316ce01427df22a0457c4a2e077f56f401453b9b95b",
+      "sha256": "51a7c2f6aadf207438f9dba47c52f708e1c96ab162991b564129a36be9206fc4"
+    },
+    "shard_003_of_016": {
+      "bytes": 394670080,
+      "file_identity": [
+        31,
+        682107296,
+        394670080,
+        1796271063150195360,
+        1796271063150195360
+      ],
+      "roster_sha256": "2650c3dc9e51bb5f2c4ffa1f9e96108e117cf598f1a8a589126766a940c46461",
+      "sha256": "9d6f06e45610c442191cc610e28a39d46d640d39b2cc545307a153356f2254f1"
+    },
+    "shard_004_of_016": {
+      "bytes": 395735040,
+      "file_identity": [
+        31,
+        682109335,
+        395735040,
+        1796271363835574565,
+        1796271363835574565
+      ],
+      "roster_sha256": "c72d9ba62be73b5ba2403e61db4784b59fef6cbdeb8e394f54c1e770274ea4e4",
+      "sha256": "0166f5a35fbc32aa32e3cf8f7f386b28c7fc2eb07eb3e508f36319e17fd6b71e"
+    },
+    "shard_005_of_016": {
+      "bytes": 398264320,
+      "file_identity": [
+        31,
+        682111603,
+        398264320,
+        1796271755867823739,
+        1796271755867823739
+      ],
+      "roster_sha256": "c14f406779968410caa1ade62424c99ff4d1aeaa846cff31575f6ddfabd70bdf",
+      "sha256": "6a813dc059ef6a57af1e8ae1f44ed8b6ab0396747a1a6949e0baa97b2649d98a"
+    },
+    "shard_006_of_016": {
+      "bytes": 391741440,
+      "file_identity": [
+        31,
+        682737615,
+        391741440,
+        1796272128357753669,
+        1796272128357753669
+      ],
+      "roster_sha256": "44331d7cfd133c4f67face62cc09ff48b6a9519e9b2011f1608f734c894fb1be",
+      "sha256": "ae2efc742f7017e27d975f523ad2c7b6c5ee3b5072d4673a486bb8fee67b341d"
+    },
+    "shard_007_of_016": {
+      "bytes": 391833600,
+      "file_identity": [
+        31,
+        682739697,
+        391833600,
+        1796272528615271380,
+        1796272528615271380
+      ],
+      "roster_sha256": "1a838c66bf90fc00ac2a0c08f23305df3b5003e3fd60f4a5c50c5340c350df2a",
+      "sha256": "c10d7ab2b640317780bd4fb29d320f351d0b0af3c659ee83234ad06106062101"
+    },
+    "shard_008_of_016": {
+      "bytes": 392847360,
+      "file_identity": [
+        31,
+        682740786,
+        392847360,
+        1796272859613973722,
+        1796272859613973722
+      ],
+      "roster_sha256": "7db60e332641608e4c565b7ce7a55cebaad8a686ddce57657e091f20f47c256a",
+      "sha256": "b36e27523c0a9e515738d4c50bbf5b56162a73ed8152ab4095298a8a96845026"
+    },
+    "shard_009_of_016": {
+      "bytes": 391690240,
+      "file_identity": [
+        31,
+        682741605,
+        391690240,
+        1796273160426433034,
+        1796273160426433034
+      ],
+      "roster_sha256": "e4da994ffece2726bf67f0be22c57e389e63c86a6ef47d5a53c00b535e757912",
+      "sha256": "50604cbbf15aa2c614d0d2d359b01fb86a9d48c3b1531b5ce3c52d1f929ca91f"
+    },
+    "shard_010_of_016": {
+      "bytes": 390707200,
+      "file_identity": [
+        31,
+        682104210,
+        390707200,
+        1796269601841594236,
+        1796269601841594236
+      ],
+      "roster_sha256": "b00bc63bf2b02b9773ecbe1313d9eb9ca91cfe419c7e31b395057f5c6a057265",
+      "sha256": "7ec1b2d516888dd8faa578ba4414a698e66201e35f2e993873dda6dafe3333e9"
+    },
+    "shard_011_of_016": {
+      "bytes": 393707520,
+      "file_identity": [
+        31,
+        682106930,
+        393707520,
+        1796270823339992523,
+        1796270823339992523
+      ],
+      "roster_sha256": "f101bdc93f332e9c5b299d6756d387027f8c6454311ff381e91a62574f41bc83",
+      "sha256": "fce265db728bf21af4a8a697489e018a2d46755f77879efd112a5821cca0d311"
+    },
+    "shard_012_of_016": {
+      "bytes": 395591680,
+      "file_identity": [
+        31,
+        682743182,
+        395591680,
+        1796273592814036257,
+        1796273592814036257
+      ],
+      "roster_sha256": "c58e67fca1dd7e03059c2d48a24b16f1a174491aa3973f688d86c042047aeb32",
+      "sha256": "ea8c2d511ba7c243e961894cd05d00db0573302d887c5dadbbcc0257ef578c93"
+    },
+    "shard_013_of_016": {
+      "bytes": 397148160,
+      "file_identity": [
+        31,
+        682743735,
+        397148160,
+        1796273949380661734,
+        1796273949380661734
+      ],
+      "roster_sha256": "23761628dfe26b37853e29e44cec24aa3757f498b2fe1308e2bbf49672e27dd4",
+      "sha256": "dd8d9e43e801c0ed79b93c78cac0e0a29f7c7e8fa057e93640e384e49a2d3d02"
+    },
+    "shard_014_of_016": {
+      "bytes": 390686720,
+      "file_identity": [
+        31,
+        682745427,
+        390686720,
+        1796274526454452797,
+        1796274526454452797
+      ],
+      "roster_sha256": "2b04aff1b3fc35831898ad742fa3bf896d229a19ea752c7409b90b3107a076a4",
+      "sha256": "ba10e5602861717eea34b11f1a5389a2aa7dc246ff03cfda5d1e1b77a372d3b0"
+    },
+    "shard_015_of_016": {
+      "bytes": 390676480,
+      "file_identity": [
+        31,
+        682745719,
+        390676480,
+        1796274623230133149,
+        1796274623230133149
+      ],
+      "roster_sha256": "8096f20e0294dd6ea0a7700aaab4ad7f1b4e2ed071ecefb23364e073207382ec",
+      "sha256": "e50b34d6cd79580242047479752f776942cf735eec164755c58dbd51ee0044a6"
+    }
+  },
+  "whole_tar_hashes_verified_this_run": 16,
+  "wrapper_sha256": "9c13af97b443fe70990c80daf918c8a1ecc2bfa07bd350513d4297830c0ba14a"
+}

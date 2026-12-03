@@ -1,0 +1,181 @@
+{
+  "schema": 1,
+  "base_release_commit": "560b59755ac4141589e98e7ae7c3bffb888ce98a",
+  "base_p_lower": "33/50",
+  "verifier_sha256": "53c24c7968e835a52b717974a34efef0dd7bed7c8bc80d5d213d5e6d35d66996",
+  "requirements_sha256": "23848681fe80072b30b606f14a841ab789194d229d0fb31912684a5b54aaf685",
+  "parameters": {
+    "width": ".00025",
+    "gain": "6.5",
+    "scale": 1000000000,
+    "panels": 2048
+  },
+  "bands": [
+    {
+      "name": "H",
+      "grid": [
+        432,
+        432,
+        864,
+        144
+      ],
+      "c": [
+        "29/100",
+        "3/10"
+      ],
+      "parts": [
+        {
+          "name": "H01",
+          "lower": "0.29",
+          "upper": "0.29125",
+          "exit_status": 0,
+          "stdout_sha256": "d5dd804201645e2fd5b578ad79589b06d551a98e624bb7a4a27618ab7ceb7c75"
+        },
+        {
+          "name": "H02",
+          "lower": "0.29125",
+          "upper": "0.2925",
+          "exit_status": 0,
+          "stdout_sha256": "ddda6836cd5de050179f92779e10d3bc07990ea28fb1b39075d5d41c7067c430"
+        },
+        {
+          "name": "H03",
+          "lower": "0.2925",
+          "upper": "0.29375",
+          "exit_status": 0,
+          "stdout_sha256": "18f95fc767fad1b3f97ded0c7451fbe10f84b26655400e65cff17a0271beae35"
+        },
+        {
+          "name": "H04",
+          "lower": "0.29375",
+          "upper": "0.295",
+          "exit_status": 0,
+          "stdout_sha256": "76734ec995c4c4d3c40698ca33d7bbe759bbc927d0918f25d4985ae75b4e959d"
+        },
+        {
+          "name": "H05",
+          "lower": "0.295",
+          "upper": "0.29625",
+          "exit_status": 0,
+          "stdout_sha256": "d4661032ebc343a262e58e7dc89a8e6e8d5f8ec9585b50515bb6bcd3193bb1a3"
+        },
+        {
+          "name": "H06",
+          "lower": "0.29625",
+          "upper": "0.2975",
+          "exit_status": 0,
+          "stdout_sha256": "796c3c238f5e5424c69a8a69fa4663199e3f97c3eaff604d917b57e1c1988d37"
+        },
+        {
+          "name": "H07",
+          "lower": "0.2975",
+          "upper": "0.29875",
+          "exit_status": 0,
+          "stdout_sha256": "971c388b12661800427f012f692d85c2308518afd1f204cca5c9637acb517eb9"
+        },
+        {
+          "name": "H08",
+          "lower": "0.29875",
+          "upper": "0.3",
+          "exit_status": 0,
+          "stdout_sha256": "888a1cb7f2ec98461cc2a7f25ce5ae13ec29f358f0f7245892137c4703192f5a"
+        }
+      ],
+      "independent_replay": true,
+      "isolated_python": false,
+      "recorded_python": "3.13.18"
+    },
+    {
+      "name": "G",
+      "grid": [
+        288,
+        288,
+        576,
+        96
+      ],
+      "c": [
+        "3/10",
+        "31/100"
+      ],
+      "parts": [
+        {
+          "name": "G4",
+          "lower": ".30",
+          "upper": ".3025",
+          "exit_status": 0,
+          "stdout_sha256": "77624e424b62f5ece3fafe4cb1b1f984a5192c3915b69eb6d1223346845de7a6"
+        },
+        {
+          "name": "G3",
+          "lower": ".3025",
+          "upper": ".305",
+          "exit_status": 0,
+          "stdout_sha256": "600d42b5de56ab641f4f2554f0125339adaab0c8197f1b76577bb3e9ce3fb407"
+        },
+        {
+          "name": "G2",
+          "lower": ".305",
+          "upper": ".3075",
+          "exit_status": 0,
+          "stdout_sha256": "ca8b635c3d601de3bfe99bd146f0e46021acc0c496ca88649a0f1bd6a07744d1"
+        },
+        {
+          "name": "G1",
+          "lower": ".3075",
+          "upper": ".31",
+          "exit_status": 0,
+          "stdout_sha256": "61d2eb6ba04ef86a40dfaa5a3f518f0d4e5fbc669e3e1cfebf9cd51f909221c7"
+        }
+      ],
+      "independent_replay": true,
+      "isolated_python": true
+    },
+    {
+      "name": "F",
+      "grid": [
+        288,
+        288,
+        576,
+        96
+      ],
+      "c": [
+        "31/100",
+        "8/25"
+      ],
+      "parts": [
+        {
+          "name": "F4",
+          "lower": ".31",
+          "upper": ".3125",
+          "exit_status": 0,
+          "stdout_sha256": "25b1b6c86ecb4dcdcd93b739c04281bd10b2cf7b01e97bb464238c31736c0e33"
+        },
+        {
+          "name": "F3",
+          "lower": ".3125",
+          "upper": ".315",
+          "exit_status": 0,
+          "stdout_sha256": "ac3d6e3695c9ab02db31c079882a705c08702c53b6accb7b7d8074bce77d887f"
+        },
+        {
+          "name": "F2",
+          "lower": ".315",
+          "upper": ".3175",
+          "exit_status": 0,
+          "stdout_sha256": "8df77f13d4c0585081cfc5a3b2adc573a0ac8eb9c771e88ec1f2295f8f43bb80"
+        },
+        {
+          "name": "F1",
+          "lower": ".3175",
+          "upper": ".32",
+          "exit_status": 0,
+          "stdout_sha256": "79c9fccf81ab754186cbe7e3a52b2674c7fd9787e9702c62a11a172cbb05e830"
+        }
+      ],
+      "independent_replay": true,
+      "isolated_python": true
+    }
+  ],
+  "candidate_revision": 2,
+  "h_independent_replay_sha256": "bc1d2b346d4d9eb4f29e5c9fcaca915a51128e9934718a22e08774ea55b859fe"
+}
