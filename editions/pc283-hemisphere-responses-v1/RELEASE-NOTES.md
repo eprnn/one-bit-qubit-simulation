@@ -2,7 +2,7 @@
 
 This is Erno Pirinen’s 4 December 2026 research preprint, with an editable source archive and two standalone reproduction companions. It has not been peer reviewed.
 
-For `1/2 < p <= 1099/2000`, two centered hemisphere responses selected by one bit cannot reproduce all binary projective measurements on both qubits. The result allows a correlated or singular pre-input pair law, randomized Alice routing, and arbitrary measurable tie choices. The manuscript also gives two finite-setting protocols, one for six specified Alice axes and arbitrary binary projective Bob measurements on known pure states, and one for six fixed icosahedral Bob axes and arbitrary finite-outcome Alice POVMs on known two-qubit states. The unrestricted one-bit question remains open.
+Let `p` be the larger squared Schmidt coefficient of a pure two-qubit state. For `1/2 < p <= 1099/2000`, two centered hemisphere responses selected by one bit cannot reproduce all binary projective measurements on both qubits. The result allows a correlated or singular pre-input pair law, randomized Alice routing, and arbitrary measurable tie choices. Our earlier preprint gives a protocol in the same response class for `63/100 <= p <= 1`; the cited results leave the range in between without a full classification. The manuscript also gives two finite-setting protocols, one for six specified Alice axes and arbitrary binary projective Bob measurements on known pure states, and one for six fixed icosahedral Bob axes and arbitrary finite-outcome Alice POVMs on known two-qubit states. The unrestricted one-bit question remains open.
 
 - `paper.pdf` is the frozen manuscript.
 - `pc283-hemisphere-responses-v1.tar.gz` is the editable source and includes the build instructions and licensing.
