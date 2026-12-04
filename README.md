@@ -8,6 +8,10 @@ The [3 December 2026 proof companion](editions/pc283-p0630/README.md) contains t
 
 The [4 December 2026 manuscript](editions/pc283-hemisphere-responses-v1/README.md) collects the near-Bell exclusion for centered hemisphere responses, two separate finite-setting protocols, and their reproduction material.
 
+## Local models for the lossy singlet
+
+[Manuscript, editable sources and verification supplement](editions/singlet-detection-paper-v1/README.md)
+
 ## Earlier edition
 
 The account below describes the earlier p ≥ 0.66 result and includes the subsequently confirmed Gemini app attribution. The original signed account is at [commit 560b597](https://github.com/eprnn/one-bit-qubit-simulation/tree/560b59755ac4141589e98e7ae7c3bffb888ce98a).
