@@ -1,0 +1,28 @@
+{
+  "assets": {
+    "pc283-hemisphere-7x15-v1.tar.gz": {
+      "bytes": 27465,
+      "sha256": "3b2d7cbe2c8b5d5afee61e1085f0556dd3843466b7a45b06124589f697f4d504"
+    },
+    "pc283-hemisphere-lean-v1.tar.gz": {
+      "bytes": 42722,
+      "sha256": "fb6c3d4ea21fb6ff583c9507cac59e54a4b02d3756468b0aab1ce16e62e551bc"
+    },
+    "pc283-hemisphere-responses-v2.pdf": {
+      "bytes": 140818,
+      "sha256": "56b09830282aa57747aee3a0709c05e4bcd383772ba0f8ed582ec22559e32c05"
+    },
+    "pc283-hemisphere-responses-v2.tar.gz": {
+      "bytes": 270847,
+      "sha256": "bdac92759933d21547385c082be528facc731fa1e42631f35a34e7cc9c614248"
+    }
+  },
+  "author": "Erno Pirinen",
+  "date": "2026-12-05",
+  "edition": 2,
+  "peer_review": "not peer reviewed",
+  "sha256sums_sha256": "ba38392d37726420684af9c7f34171fe40b59593b58974ae7e0ffaf75948abd4",
+  "supersedes": "pc283-hemisphere-responses-v1",
+  "tag": "pc283-hemisphere-responses-v2",
+  "title": "Limits of hemisphere responses in one-bit simulation of entangled qubit pairs"
+}

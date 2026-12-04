@@ -6,7 +6,7 @@ The [3 December 2026 proof companion](editions/pc283-p0630/README.md) contains t
 
 ## Hemisphere response limits and finite-setting protocols
 
-The [4 December 2026 manuscript](editions/pc283-hemisphere-responses-v1/README.md) collects the near-Bell exclusion for centered hemisphere responses, two separate finite-setting protocols, and their reproduction material.
+The [5 December 2026 manuscript, version 2](editions/pc283-hemisphere-responses-v2/README.md) collects the near-Bell exclusion for centered hemisphere responses, two separate finite-setting protocols, and their reproduction material. [Version 1](editions/pc283-hemisphere-responses-v1/README.md) was published on 4 December 2026.
 
 ## Local models for the lossy singlet
 
