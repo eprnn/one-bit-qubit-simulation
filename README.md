@@ -4,6 +4,10 @@ For a known pure two-qubit state whose larger squared Schmidt coefficient is **p
 
 The [3 December 2026 proof companion](editions/pc283-p0630/README.md) contains the proof, source and replay records. From this checkout, run `python3 -B editions/pc283-p0630/review.py` to check the compact evidence. The [signed edition and witness archives](https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-p0630-v1) support a complete numerical replay. The edition applies Apache License 2.0 to original code and CC BY 4.0 to original proof, documentation and results, with the enclosed credits and third-party notices.
 
+## Hemisphere response limits and finite-setting protocols
+
+The [4 December 2026 manuscript](editions/pc283-hemisphere-responses-v1/README.md) collects the near-Bell exclusion for centered hemisphere responses, two separate finite-setting protocols, and their reproduction material.
+
 ## Earlier edition
 
 The account below describes the earlier p ≥ 0.66 result and includes the subsequently confirmed Gemini app attribution. The original signed account is at [commit 560b597](https://github.com/eprnn/one-bit-qubit-simulation/tree/560b59755ac4141589e98e7ae7c3bffb888ce98a).
