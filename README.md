@@ -12,6 +12,10 @@ The [5 December 2026 manuscript, version 2](editions/pc283-hemisphere-responses-
 
 [Manuscript, editable sources and verification supplement](editions/singlet-detection-paper-v1/README.md)
 
+## Affine response limits near maximal entanglement
+
+[Manuscript, editable sources and verification supplements](editions/pc283-affine-paper-v1/README.md)
+
 ## Earlier edition
 
 The account below describes the earlier p ≥ 0.66 result and includes the subsequently confirmed Gemini app attribution. The original signed account is at [commit 560b597](https://github.com/eprnn/one-bit-qubit-simulation/tree/560b59755ac4141589e98e7ae7c3bffb888ce98a).

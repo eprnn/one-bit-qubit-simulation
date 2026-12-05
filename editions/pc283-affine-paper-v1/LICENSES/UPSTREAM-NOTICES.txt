@@ -1,0 +1,30 @@
+Third-party font notices for embedded PDF subsets
+
+DejaVu Serif and DejaVu Serif Italic are supplied with Matplotlib and used by the original illustration.
+See LICENSE-DEJAVU.txt (exact copy of the installed Matplotlib font-distribution notice).
+
+American Mathematical Society Type 1 Computer Modern and symbol fonts:
+The copyright and reserved names below were extracted from the actual cached Type 1 font files.
+These fonts carry the SIL Open Font License, Version 1.1. The complete license text is LICENSE-SIL-OFL-1.1.txt.
+
+Copyright (c) 1997, 2009 American Mathematical Society (<http://www.ams.org>), with Reserved Font Name CMBX10.
+Copyright (c) 1997, 2009 American Mathematical Society (<http://www.ams.org>), with Reserved Font Name CMEX10.
+Copyright (c) 1997, 2009 American Mathematical Society (<http://www.ams.org>), with Reserved Font Name CMMI10.
+Copyright (c) 1997, 2009 American Mathematical Society (<http://www.ams.org>), with Reserved Font Name CMMI6.
+Copyright (c) 1997, 2009 American Mathematical Society (<http://www.ams.org>), with Reserved Font Name CMMI8.
+Copyright (c) 1997, 2009 American Mathematical Society (<http://www.ams.org>), with Reserved Font Name CMR10.
+Copyright (c) 1997, 2009 American Mathematical Society (<http://www.ams.org>), with Reserved Font Name CMR6.
+Copyright (c) 1997, 2009 American Mathematical Society (<http://www.ams.org>), with Reserved Font Name CMR7.
+Copyright (c) 1997, 2009 American Mathematical Society (<http://www.ams.org>), with Reserved Font Name CMR8.
+Copyright (c) 1997, 2009 American Mathematical Society (<http://www.ams.org>), with Reserved Font Name CMSY10.
+Copyright (c) 1997, 2009 American Mathematical Society (<http://www.ams.org>), with Reserved Font Name CMSY6.
+Copyright (c) 1997, 2009 American Mathematical Society (<http://www.ams.org>), with Reserved Font Name CMSY7.
+Copyright (c) 1997, 2009 American Mathematical Society (<http://www.ams.org>), with Reserved Font Name CMSY8.
+Copyright (c) 1997, 2009 American Mathematical Society (<http://www.ams.org>), with Reserved Font Name MSAM10.
+Copyright (c) 1997, 2009 American Mathematical Society (<http://www.ams.org>), with Reserved Font Name MSBM10.
+
+Latin Modern embedded font subsets: LMMono10-Regular, LMRoman10-Bold, LMRoman10-Italic, LMRoman10-Regular, LMRoman12-Bold, LMRoman12-Regular.
+Copyright 2003, 2009 B. Jackowski and J. M. Nowacki (on behalf of TeX users groups). This work is released under the GUST Font License --  see http://tug.org/fonts/licenses/GUST-FONT-LICENSE.txt for details.
+Full upstream terms: https://tug.org/fonts/licenses/GUST-FONT-LICENSE.txt
+
+Font programs are embedded as PDF subsets only; no standalone upstream font files are shipped.
