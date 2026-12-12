@@ -1,5 +1,27 @@
 # One-bit simulation of projective measurements on entangled qubit pairs
 
+## Revised preprints · 12 December 2026
+
+These preprints update the layout, AI contributions and verification statements. The affine paper also clarifies the proof in Section 3. Its exclusion interval is unchanged. The papers have not been peer reviewed.
+
+**Exact one-bit simulation of local projective measurements on known pure two-qubit states** · v2.0.1
+
+[PDF](editions/pc283-preprint-v2.0.1/paper.pdf) · [Source](editions/pc283-preprint-v2.0.1/paper-source.zip) · [Changes](editions/pc283-preprint-v2.0.1/EDITION-NOTES.md) · [GitHub release](https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-preprint-v2.0.1) · [Paper page](https://ernopirinen.com/research/one-bit-qubit-simulation/)
+
+**An explicit near-Bell obstruction for one-bit protocols with affine responses** · v1.0.1
+
+[PDF](editions/pc283-affine-paper-v1.0.1/pc283-affine-responses-v1.0.1.pdf) · [Source](editions/pc283-affine-paper-v1.0.1/pc283-affine-responses-v1.0.1-paper-source.zip) · [Changes](editions/pc283-affine-paper-v1.0.1/EDITION-NOTES.md) · [GitHub release](https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-affine-paper-v1.0.1) · [Paper page](https://ernopirinen.com/research/pc283-affine-responses/)
+
+**Limits of hemisphere responses in one-bit simulation of entangled qubit pairs** · v2.0.1
+
+[PDF](editions/pc283-hemisphere-responses-v2.0.1/paper.pdf) · [Source](editions/pc283-hemisphere-responses-v2.0.1/paper-source.zip) · [Changes](editions/pc283-hemisphere-responses-v2.0.1/EDITION-NOTES.md) · [GitHub release](https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-hemisphere-responses-v2.0.1) · [Paper page](https://ernopirinen.com/research/pc283-hemisphere-responses/)
+
+**Local models for the lossy singlet: one-sided efficiency 5000/9057 and equal efficiencies 10000/14057** · v1.0.1
+
+[PDF](editions/singlet-detection-paper-v1.0.1/singlet-detection.pdf) · [Source](editions/singlet-detection-paper-v1.0.1/paper-source.zip) · [Changes](editions/singlet-detection-paper-v1.0.1/EDITION-NOTES.md) · [GitHub release](https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/singlet-detection-paper-v1.0.1) · [Paper page](https://ernopirinen.com/research/singlet-detection/)
+
+## Research and earlier materials
+
 For a known pure two-qubit state whose larger squared Schmidt coefficient is **p ≥ 63/100**, shared randomness and at most one classical bit from Alice to Bob suffice to reproduce the joint Born probabilities for every pair of local binary projective measurements. The new lower band uses a correlated pair of proposed directions. This sufficient condition leaves the interval 1/2 < p < 63/100 open in this work.
 
 The [3 December 2026 proof companion](editions/pc283-p0630/README.md) contains the proof, source and replay records. From this checkout, run `python3 -B editions/pc283-p0630/review.py` to check the compact evidence. The [signed edition and witness archives](https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-p0630-v1) support a complete numerical replay. The edition applies Apache License 2.0 to original code and CC BY 4.0 to original proof, documentation and results, with the enclosed credits and third-party notices.

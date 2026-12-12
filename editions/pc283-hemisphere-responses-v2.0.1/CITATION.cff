@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "To cite the manuscript, use the preferred citation."
+title: "Limits of hemisphere responses in one-bit simulation of entangled qubit pairs"
+type: software
+authors:
+  - family-names: Pirinen
+    given-names: Erno
+    orcid: "https://orcid.org/0009-0006-7538-4661"
+version: "2.0.1"
+preferred-citation:
+  type: generic
+  title: "Limits of hemisphere responses in one-bit simulation of entangled qubit pairs"
+  authors:
+    - family-names: Pirinen
+      given-names: Erno
+      orcid: "https://orcid.org/0009-0006-7538-4661"
+  version: "2.0.1"

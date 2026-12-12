@@ -1,0 +1,3 @@
+# Limits of hemisphere responses in one-bit simulation of entangled qubit pairs
+
+Edition v2.0.1 (11 December 2026). The manuscript has been reformatted to the current reading layout, and its AI Use Disclosure and verification-status statement have been organized to identify the responsible human author, model contributions, and scope of review. The scientific text, original figures, references and stated limits are unchanged. Previous edition: v2; [earlier public release](https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-hemisphere-responses-v2). No new numerical or formal verification of the scientific claims is asserted by this edition.

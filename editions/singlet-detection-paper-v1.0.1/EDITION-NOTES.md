@@ -1,0 +1,3 @@
+# Local models for the lossy singlet: one-sided efficiency 5000/9057 and equal efficiencies 10000/14057
+
+Edition v1.0.1 (11 December 2026). The manuscript has been reformatted to the current reading layout, and its AI Use Disclosure and verification-status statement have been organized to identify the responsible human author, model contributions, and scope of review. The scientific text, original figures, references and stated limits are unchanged. Previous edition: v1; [earlier public release](https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/singlet-detection-paper-v1). No new numerical or formal verification of the scientific claims is asserted by this edition.
