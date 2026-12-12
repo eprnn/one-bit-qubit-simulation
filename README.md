@@ -4,17 +4,19 @@ For a known pure two-qubit state whose larger squared Schmidt coefficient is **p
 
 The [3 December 2026 proof companion](editions/pc283-p0630/README.md) contains the proof, source and replay records. From this checkout, run `python3 -B editions/pc283-p0630/review.py` to check the compact evidence. The [signed edition and witness archives](https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-p0630-v1) support a complete numerical replay. The edition applies Apache License 2.0 to original code and CC BY 4.0 to original proof, documentation and results, with the enclosed credits and third-party notices.
 
+[Preprint, version 2](https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-preprint-v2) · [Zenodo](https://doi.org/10.5281/zenodo.24780708)
+
 ## Hemisphere response limits and finite-setting protocols
 
-The [5 December 2026 manuscript, version 2](editions/pc283-hemisphere-responses-v2/README.md) collects the near-Bell exclusion for centered hemisphere responses, two separate finite-setting protocols, and their reproduction material. [Version 1](editions/pc283-hemisphere-responses-v1/README.md) was published on 4 December 2026.
+The [5 December 2026 manuscript, version 2](editions/pc283-hemisphere-responses-v2/README.md) ([Zenodo](https://doi.org/10.5281/zenodo.24848171)) collects the near-Bell exclusion for centered hemisphere responses, two separate finite-setting protocols, and their reproduction material. [Version 1](editions/pc283-hemisphere-responses-v1/README.md) was published on 4 December 2026.
 
 ## Local models for the lossy singlet
 
-[Manuscript, editable sources and verification supplement](editions/singlet-detection-paper-v1/README.md)
+[Manuscript, editable sources and verification supplement](editions/singlet-detection-paper-v1/README.md) · [Zenodo](https://doi.org/10.5281/zenodo.24848061)
 
 ## Affine response limits near maximal entanglement
 
-[Manuscript, editable sources and verification supplements](editions/pc283-affine-paper-v1/README.md)
+[Manuscript, editable sources and verification supplements](editions/pc283-affine-paper-v1/README.md) · [Zenodo](https://doi.org/10.5281/zenodo.24854489)
 
 ## Earlier edition
 
