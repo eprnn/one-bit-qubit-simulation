@@ -6,19 +6,19 @@ These preprints update the layout, AI contributions and verification statements.
 
 **Exact one-bit simulation of local projective measurements on known pure two-qubit states** · v2.0.1
 
-[PDF](editions/pc283-preprint-v2.0.1/paper.pdf) · [Source](editions/pc283-preprint-v2.0.1/paper-source.zip) · [Changes](editions/pc283-preprint-v2.0.1/EDITION-NOTES.md) · [GitHub release](https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-preprint-v2.0.1) · [Paper page](https://ernopirinen.com/research/one-bit-qubit-simulation/)
+[PDF](editions/pc283-preprint-v2.0.1/paper.pdf) · [Source](editions/pc283-preprint-v2.0.1/paper-source.zip) · [Changes](editions/pc283-preprint-v2.0.1/EDITION-NOTES.md) · [GitHub release](https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-preprint-v2.0.1) · [Paper page](https://ernopirinen.com/research/one-bit-qubit-simulation/) · [Zenodo](https://doi.org/10.5281/zenodo.25127682)
 
 **An explicit near-Bell obstruction for one-bit protocols with affine responses** · v1.0.1
 
-[PDF](editions/pc283-affine-paper-v1.0.1/pc283-affine-responses-v1.0.1.pdf) · [Source](editions/pc283-affine-paper-v1.0.1/pc283-affine-responses-v1.0.1-paper-source.zip) · [Changes](editions/pc283-affine-paper-v1.0.1/EDITION-NOTES.md) · [GitHub release](https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-affine-paper-v1.0.1) · [Paper page](https://ernopirinen.com/research/pc283-affine-responses/)
+[PDF](editions/pc283-affine-paper-v1.0.1/pc283-affine-responses-v1.0.1.pdf) · [Source](editions/pc283-affine-paper-v1.0.1/pc283-affine-responses-v1.0.1-paper-source.zip) · [Changes](editions/pc283-affine-paper-v1.0.1/EDITION-NOTES.md) · [GitHub release](https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-affine-paper-v1.0.1) · [Paper page](https://ernopirinen.com/research/pc283-affine-responses/) · [Zenodo](https://doi.org/10.5281/zenodo.25127630)
 
 **Limits of hemisphere responses in one-bit simulation of entangled qubit pairs** · v2.0.1
 
-[PDF](editions/pc283-hemisphere-responses-v2.0.1/paper.pdf) · [Source](editions/pc283-hemisphere-responses-v2.0.1/paper-source.zip) · [Changes](editions/pc283-hemisphere-responses-v2.0.1/EDITION-NOTES.md) · [GitHub release](https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-hemisphere-responses-v2.0.1) · [Paper page](https://ernopirinen.com/research/pc283-hemisphere-responses/)
+[PDF](editions/pc283-hemisphere-responses-v2.0.1/paper.pdf) · [Source](editions/pc283-hemisphere-responses-v2.0.1/paper-source.zip) · [Changes](editions/pc283-hemisphere-responses-v2.0.1/EDITION-NOTES.md) · [GitHub release](https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/pc283-hemisphere-responses-v2.0.1) · [Paper page](https://ernopirinen.com/research/pc283-hemisphere-responses/) · [Zenodo](https://doi.org/10.5281/zenodo.25127685)
 
 **Local models for the lossy singlet: one-sided efficiency 5000/9057 and equal efficiencies 10000/14057** · v1.0.1
 
-[PDF](editions/singlet-detection-paper-v1.0.1/singlet-detection.pdf) · [Source](editions/singlet-detection-paper-v1.0.1/paper-source.zip) · [Changes](editions/singlet-detection-paper-v1.0.1/EDITION-NOTES.md) · [GitHub release](https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/singlet-detection-paper-v1.0.1) · [Paper page](https://ernopirinen.com/research/singlet-detection/)
+[PDF](editions/singlet-detection-paper-v1.0.1/singlet-detection.pdf) · [Source](editions/singlet-detection-paper-v1.0.1/paper-source.zip) · [Changes](editions/singlet-detection-paper-v1.0.1/EDITION-NOTES.md) · [GitHub release](https://github.com/eprnn/one-bit-qubit-simulation/releases/tag/singlet-detection-paper-v1.0.1) · [Paper page](https://ernopirinen.com/research/singlet-detection/) · [Zenodo](https://doi.org/10.5281/zenodo.25127700)
 
 ## Research and earlier materials
 
